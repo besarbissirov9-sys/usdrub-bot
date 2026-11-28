@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-11-28",
  "posted": [
-  "1de13ed2ae570485",
-  "tg:markettwits:392099",
-  "tg:markettwits:392098",
-  "879af520dcddb0bf",
-  "1f4e2ecd3531fbd2",
   "tg:markettwits:392113",
   "492e5ec6962959c2",
   "5a0bee401ba84e2e",
@@ -501,25 +496,16 @@
   "a52c3761afe1c3ba",
   "tg:rbc_news:161641",
   "tg:markettwits:395182",
-  "tg:rbc_news:161633"
+  "tg:rbc_news:161633",
+  "tg:banksta:106420",
+  "e122bfbe8197daeb",
+  "tg:banksta:106415",
+  "tg:markettwits:395188",
+  "tg:banksta:106414"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:394958",
-   "tg:markettwits:394959",
-   "tg:markettwits:394960",
-   "tg:markettwits:394961",
-   "tg:markettwits:394962",
-   "tg:markettwits:394963",
-   "tg:markettwits:394964",
-   "tg:markettwits:394966",
-   "tg:markettwits:394967",
-   "tg:markettwits:394968",
-   "tg:markettwits:394970",
-   "tg:markettwits:394971",
-   "tg:markettwits:394972",
-   "tg:markettwits:394973",
    "tg:markettwits:394975",
    "tg:markettwits:394976",
    "tg:markettwits:394969",
@@ -605,10 +591,23 @@
    "tg:markettwits:395178",
    "tg:markettwits:395179",
    "tg:markettwits:395180",
-   "tg:markettwits:395182"
+   "tg:markettwits:395182",
+   "tg:markettwits:395183",
+   "tg:markettwits:395184",
+   "tg:markettwits:395185",
+   "tg:markettwits:395186",
+   "tg:markettwits:395187",
+   "tg:markettwits:395189",
+   "tg:markettwits:395190",
+   "tg:markettwits:395192",
+   "tg:markettwits:395193",
+   "tg:markettwits:395194",
+   "tg:markettwits:395195",
+   "tg:markettwits:395196",
+   "tg:markettwits:395197",
+   "tg:markettwits:395188"
   ],
   "russianmacro": [
-   "tg:russianmacro:23668",
    "tg:russianmacro:23669",
    "tg:russianmacro:23670",
    "tg:russianmacro:23671",
@@ -707,7 +706,8 @@
    "tg:russianmacro:23785",
    "tg:russianmacro:23787",
    "tg:russianmacro:23788",
-   "tg:russianmacro:23775"
+   "tg:russianmacro:23775",
+   "tg:russianmacro:23781"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -759,24 +759,6 @@
    "tg:xtxixty:7060"
   ],
   "banksta": [
-   "tg:banksta:106131",
-   "tg:banksta:106132",
-   "tg:banksta:106133",
-   "tg:banksta:106134",
-   "tg:banksta:106135",
-   "tg:banksta:106136",
-   "tg:banksta:106137",
-   "tg:banksta:106138",
-   "tg:banksta:106140",
-   "tg:banksta:106179",
-   "tg:banksta:106181",
-   "tg:banksta:106182",
-   "tg:banksta:106204",
-   "tg:banksta:106205",
-   "tg:banksta:106206",
-   "tg:banksta:106207",
-   "tg:banksta:106208",
-   "tg:banksta:106209",
    "tg:banksta:106210",
    "tg:banksta:106212",
    "tg:banksta:106213",
@@ -858,7 +840,25 @@
    "tg:banksta:106401",
    "tg:banksta:106402",
    "tg:banksta:106403",
-   "tg:banksta:106404"
+   "tg:banksta:106404",
+   "tg:banksta:106405",
+   "tg:banksta:106406",
+   "tg:banksta:106407",
+   "tg:banksta:106408",
+   "tg:banksta:106409",
+   "tg:banksta:106410",
+   "tg:banksta:106411",
+   "tg:banksta:106412",
+   "tg:banksta:106416",
+   "tg:banksta:106417",
+   "tg:banksta:106418",
+   "tg:banksta:106419",
+   "tg:banksta:106421",
+   "tg:banksta:106422",
+   "tg:banksta:106423",
+   "tg:banksta:106420",
+   "tg:banksta:106415",
+   "tg:banksta:106414"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84435",
@@ -963,19 +963,6 @@
    "tg:cbrstocks:84584"
   ],
   "rbc_news": [
-   "tg:rbc_news:161440",
-   "tg:rbc_news:161441",
-   "tg:rbc_news:161442",
-   "tg:rbc_news:161443",
-   "tg:rbc_news:161444",
-   "tg:rbc_news:161445",
-   "tg:rbc_news:161446",
-   "tg:rbc_news:161447",
-   "tg:rbc_news:161448",
-   "tg:rbc_news:161450",
-   "tg:rbc_news:161451",
-   "tg:rbc_news:161452",
-   "tg:rbc_news:161453",
    "tg:rbc_news:161454",
    "tg:rbc_news:161455",
    "tg:rbc_news:161494",
@@ -1062,16 +1049,22 @@
    "tg:rbc_news:161644",
    "tg:rbc_news:161645",
    "tg:rbc_news:161641",
-   "tg:rbc_news:161633"
+   "tg:rbc_news:161633",
+   "tg:rbc_news:161646",
+   "tg:rbc_news:161647",
+   "tg:rbc_news:161648",
+   "tg:rbc_news:161650",
+   "tg:rbc_news:161651",
+   "tg:rbc_news:161652",
+   "tg:rbc_news:161653",
+   "tg:rbc_news:161654",
+   "tg:rbc_news:161655",
+   "tg:rbc_news:161656",
+   "tg:rbc_news:161657",
+   "tg:rbc_news:161658",
+   "tg:rbc_news:161659"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82128",
-   "tg:interfaxonline:82129",
-   "tg:interfaxonline:82130",
-   "tg:interfaxonline:82131",
-   "tg:interfaxonline:82132",
-   "tg:interfaxonline:82134",
-   "tg:interfaxonline:82135",
    "tg:interfaxonline:82136",
    "tg:interfaxonline:82137",
    "tg:interfaxonline:82138",
@@ -1164,22 +1157,24 @@
    "tg:interfaxonline:82254",
    "tg:interfaxonline:82255",
    "tg:interfaxonline:82256",
-   "tg:interfaxonline:82257"
+   "tg:interfaxonline:82257",
+   "tg:interfaxonline:82258",
+   "tg:interfaxonline:82259",
+   "tg:interfaxonline:82260",
+   "tg:interfaxonline:82261",
+   "tg:interfaxonline:82262",
+   "tg:interfaxonline:82263",
+   "tg:interfaxonline:82264"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1795871722.462568,
+   "ts": 1795899425.3708935,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "9e07b45b29d408f7",
-  "b91e59deb590d50f",
-  "1de13ed2ae570485",
-  "tg:markettwits:392099",
-  "tg:markettwits:392098",
   "879af520dcddb0bf",
   "1f4e2ecd3531fbd2",
   "tg:markettwits:392113",
@@ -1674,7 +1669,12 @@
   "a52c3761afe1c3ba",
   "tg:rbc_news:161641",
   "tg:markettwits:395182",
-  "tg:rbc_news:161633"
+  "tg:rbc_news:161633",
+  "tg:banksta:106420",
+  "e122bfbe8197daeb",
+  "tg:banksta:106415",
+  "tg:markettwits:395188",
+  "tg:banksta:106414"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1782,14 +1782,44 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1795871752.5764592
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "Цены на съёмное жильё в России впервые за семь лет пошли…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1795899440.8124297
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "Риал Ирана рухнул почти до 3 млн за доллар на фоне санкций",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1795899442.7224965
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "Программа льготного автокредитования рискует остановиться…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1795899444.6050642
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "⚠️🇮🇷#fx #иран Курс иранского риала обновил антирекорд…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1795899446.481834
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "73-летний москвич лишился 40 млн рублей, поверив…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1795899448.3637378
   }
  ],
  "recent_news": [
-  {
-   "title": "Топ-3 акции банковского сектора с потенциалом роста до 52%",
-   "text": "Топ-3 акции банковского сектора с потенциалом роста до 52% Банки могут заработать рекордную прибыль в 2026 году, а их акции все еще торгуются дешевле рынка — мы собрали три бумаги с потенциалом роста до 52% и разобрали, что может стать драйвером роста котировок каждой из них. Что происходит в секторе Банк России… Банки могут заработать рекордную прибыль в 2026 году, а их акции все еще торгуются дешевле рынка — мы собрали три бумаги с потенциалом роста до 52% и разобрали, что может стать драйвером роста котировок каждой из них. Что происходит в секторе Банк России повысил прогноз чистой…",
-   "ts": 1795438324.5087368
-  },
   {
    "title": "Золотая середина для пассивного дохода: полный разбор выпуска ОФЗ 26249",
    "text": "Золотая середина для пассивного дохода: полный разбор выпуска ОФЗ 26249 ОФЗ 26249 — это среднесрочная государственная облигация с фиксированным купонным доходом (ОФЗ-ПД), которую Минфин размещает с июня 2025 года. До погашения осталось около 5,5 лет. Главная фишка 26249 в сочетание высокого купона 11% и заметного дисконта к… ОФЗ 26249 — это среднесрочная государственная облигация с фиксированным купонным доходом (ОФЗ-ПД), которую Минфин размещает с июня 2025 года. До погашения осталось около 5,5 лет. Главная фишка 26249 в сочетание высокого купона 11% и заметного дисконта к номиналу, бумага…",
@@ -1984,12 +2014,17 @@
    "title": "Дивиденды не только для богатых: собрал 10 надежных и недорогих акций под пассивный доход",
    "text": "Дивиденды не только для богатых: собрал 10 надежных и недорогих акций под пассивный доход Привет, любители дивидендов и пассивного дохода! Я тут подумал, а что если на инвестиции в этом месяце есть всего пара тысяч или и того меньше. Значит дивиденды не для нас? Еще как для нас! Собрал десятку надежных и недорогих дивидендных акций, в которые… Привет, любители дивидендов и пассивного дохода! Я тут подумал, а что если на инвестиции в этом месяце есть всего пара тысяч или и того меньше. Значит дивиденды не для нас? Еще как для нас! Собрал десятку надежных и недорогих дивидендных акций, в…",
    "ts": 1795871752.577233
+  },
+  {
+   "title": "99% криптовалют исчезнут в ближайшие десять лет, прогнозирует Bank of America. Обесцениться могут 26 тыс. токенов. Сам банк уже инвестирует в биткоин-фонды.…",
+   "text": "99% криптовалют исчезнут в ближайшие десять лет, прогнозирует Bank of America. Обесцениться могут 26 тыс. токенов. Сам банк уже инвестирует в биткоин-фонды. @banksta 99% криптовалют исчезнут в ближайшие десять лет, прогнозирует Bank of America. Обесцениться могут 26 тыс. токенов. Сам банк уже инвестирует в биткоин-фонды. @banksta 99% криптовалют исчезнут в ближайшие десять лет, прогнозирует Bank of America. Обесцениться могут 26 тыс. токенов. Сам банк уже инвестирует в биткоин-фонды. @banksta",
+   "ts": 1795899448.3639894
   }
  ],
  "cbr_next": "2026-11-25",
  "week_cal": "2026-11-23",
  "week_poll": "2026-11-23",
  "week_chart": "2026-11-22",
- "digest_date": "2026-11-24",
+ "digest_date": "2026-11-28",
  "week_fc": "2026-11-27"
 }
