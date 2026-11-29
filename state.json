@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-11-28",
  "posted": [
-  "tg:markettwits:392113",
-  "492e5ec6962959c2",
-  "5a0bee401ba84e2e",
-  "9dfa0a103c80e404",
-  "tg:interfaxonline:81178",
   "e83f72cf015e7a55",
   "d259b6084a94df39",
   "f56ac7deecfb7a9f",
@@ -501,7 +496,12 @@
   "e122bfbe8197daeb",
   "tg:banksta:106415",
   "tg:markettwits:395188",
-  "tg:banksta:106414"
+  "tg:banksta:106414",
+  "7ed2f1f433868949",
+  "1e9b9678866f494b",
+  "7e167081655afb0b",
+  "567c4fe69e9139a3",
+  "e503513f167e6c5f"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -759,14 +759,6 @@
    "tg:xtxixty:7060"
   ],
   "banksta": [
-   "tg:banksta:106210",
-   "tg:banksta:106212",
-   "tg:banksta:106213",
-   "tg:banksta:106214",
-   "tg:banksta:106215",
-   "tg:banksta:106241",
-   "tg:banksta:106242",
-   "tg:banksta:106243",
    "tg:banksta:106244",
    "tg:banksta:106245",
    "tg:banksta:106246",
@@ -858,7 +850,15 @@
    "tg:banksta:106423",
    "tg:banksta:106420",
    "tg:banksta:106415",
-   "tg:banksta:106414"
+   "tg:banksta:106414",
+   "tg:banksta:106424",
+   "tg:banksta:106425",
+   "tg:banksta:106426",
+   "tg:banksta:106427",
+   "tg:banksta:106428",
+   "tg:banksta:106429",
+   "tg:banksta:106430",
+   "tg:banksta:106431"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84435",
@@ -1065,8 +1065,6 @@
    "tg:rbc_news:161659"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82136",
-   "tg:interfaxonline:82137",
    "tg:interfaxonline:82138",
    "tg:interfaxonline:82139",
    "tg:interfaxonline:82140",
@@ -1164,7 +1162,9 @@
    "tg:interfaxonline:82261",
    "tg:interfaxonline:82262",
    "tg:interfaxonline:82263",
-   "tg:interfaxonline:82264"
+   "tg:interfaxonline:82264",
+   "tg:interfaxonline:82265",
+   "tg:interfaxonline:82267"
   ]
  },
  "rate_samples": [
@@ -1172,14 +1172,14 @@
    "ts": 1795899425.3708935,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1795916995.7731152,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "879af520dcddb0bf",
-  "1f4e2ecd3531fbd2",
-  "tg:markettwits:392113",
-  "492e5ec6962959c2",
-  "5a0bee401ba84e2e",
   "9dfa0a103c80e404",
   "tg:interfaxonline:81178",
   "e83f72cf015e7a55",
@@ -1674,149 +1674,49 @@
   "e122bfbe8197daeb",
   "tg:banksta:106415",
   "tg:markettwits:395188",
-  "tg:banksta:106414"
+  "tg:banksta:106414",
+  "7ed2f1f433868949",
+  "1e9b9678866f494b",
+  "7e167081655afb0b",
+  "567c4fe69e9139a3",
+  "e503513f167e6c5f"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-11-28",
-   "headline": "Главные новости к вечеру 27 ноября. Кратко: ▪…",
+   "date": "2026-11-29",
+   "headline": "Финансист объяснила, как доллар победил ключевые валюты, а…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1795819825.6563249
+   "ts": 1795917017.3811378
   },
   {
-   "date": "2026-11-28",
-   "headline": "Жесткая риторика ЦБ поддерживает рубль, но сезонный фактор…",
+   "date": "2026-11-29",
+   "headline": "Фильм «Рождение империи» собрал в прокате более 1 млрд…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1795819827.4740636
+   "ts": 1795917019.2642086
   },
   {
-   "date": "2026-11-28",
-   "headline": "Полупроводники становятся новым фактором глобального…",
+   "date": "2026-11-29",
+   "headline": "Центробанк опубликовал официальный курс валют с субботы",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1795819829.2823076
+   "ts": 1795917021.145622
   },
   {
-   "date": "2026-11-28",
-   "headline": "\"Спрос на валюту сдержанный\": юань закрепился выше 12,3…",
+   "date": "2026-11-29",
+   "headline": "Официальный курс доллара составил 82,27 рубля",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1795819831.093046
+   "ts": 1795917023.0312488
   },
   {
-   "date": "2026-11-28",
-   "headline": "Юань завершил неделю ростом до 12,31 рубля",
+   "date": "2026-11-29",
+   "headline": "ЦБ повысил официальный курс доллара на 28 ноября до…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1795819832.9001477
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Рубль в пятницу умеренно подешевел в паре с юанем перед…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795839587.3574824
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "\"СПБ биржа\" с 1 декабря начинает торги за рубли тремя…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795839589.2042878
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Потери Ирака от вывоза нефти из Курдистана превысили 100…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795839591.0247898
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Россельхозбанк подал иск к Euroclear Bank на 954 миллиона…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795839592.843016
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "🇷🇺#fx #россия ЦБ установил официальные курсы валют на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795839594.6597414
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "69-летняя пенсионерка Альфия из Уфы, фанатка K-pop группы…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795871744.6808286
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Доллар завершил неделю у сопротивления: что показывает…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795871746.665019
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Австралийский миллиардер, основатель компании Virtual…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795871748.6713455
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "🎁 Представьте, что вы выиграли акции Сбера общей…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795871750.61435
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "💱Что будет с курсом доллара в декабре: разбор Осень 2026…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795871752.5764592
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Цены на съёмное жильё в России впервые за семь лет пошли…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795899440.8124297
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Риал Ирана рухнул почти до 3 млн за доллар на фоне санкций",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795899442.7224965
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Программа льготного автокредитования рискует остановиться…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795899444.6050642
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "⚠️🇮🇷#fx #иран Курс иранского риала обновил антирекорд…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795899446.481834
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "73-летний москвич лишился 40 млн рублей, поверив…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1795899448.3637378
+   "ts": 1795917024.9118917
   }
  ],
  "recent_news": [
