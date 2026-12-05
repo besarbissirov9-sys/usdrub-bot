@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-04",
  "posted": [
-  "efc9777039177809",
-  "tg:markettwits:392213",
-  "tg:banksta:104912",
-  "d022334914892cff",
-  "1b2a72594f15689a",
   "3597aee3f8086f9a",
   "tg:rbc_news:160126",
   "tg:interfaxonline:81206",
@@ -501,17 +496,16 @@
   "5c9f45e42e64da59",
   "4e9543218655a340",
   "tg:banksta:106896",
-  "tg:banksta:106894"
+  "tg:banksta:106894",
+  "95e2b3de6c40a5f9",
+  "4d58083707d3a760",
+  "547d264813e6557c",
+  "e31abfd1f3debb75",
+  "9255533094b567e7"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:395465",
-   "tg:markettwits:395466",
-   "tg:markettwits:395467",
-   "tg:markettwits:395468",
-   "tg:markettwits:395469",
-   "tg:markettwits:395470",
    "tg:markettwits:395471",
    "tg:markettwits:395472",
    "tg:markettwits:395473",
@@ -605,7 +599,13 @@
    "tg:markettwits:396057",
    "tg:markettwits:396058",
    "tg:markettwits:396059",
-   "tg:markettwits:396060"
+   "tg:markettwits:396060",
+   "tg:markettwits:396061",
+   "tg:markettwits:396062",
+   "tg:markettwits:396063",
+   "tg:markettwits:396064",
+   "tg:markettwits:396065",
+   "tg:markettwits:396066"
   ],
   "russianmacro": [
    "tg:russianmacro:23695",
@@ -765,10 +765,6 @@
    "tg:xtxixty:7071"
   ],
   "banksta": [
-   "tg:banksta:106490",
-   "tg:banksta:106491",
-   "tg:banksta:106492",
-   "tg:banksta:106536",
    "tg:banksta:106538",
    "tg:banksta:106539",
    "tg:banksta:106540",
@@ -864,7 +860,11 @@
    "tg:banksta:106906",
    "tg:banksta:106908",
    "tg:banksta:106896",
-   "tg:banksta:106894"
+   "tg:banksta:106894",
+   "tg:banksta:106909",
+   "tg:banksta:106910",
+   "tg:banksta:106911",
+   "tg:banksta:106912"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84585",
@@ -1071,8 +1071,6 @@
    "tg:rbc_news:162080"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82331",
-   "tg:interfaxonline:82333",
    "tg:interfaxonline:82334",
    "tg:interfaxonline:82337",
    "tg:interfaxonline:82342",
@@ -1170,7 +1168,9 @@
    "tg:interfaxonline:82552",
    "tg:interfaxonline:82553",
    "tg:interfaxonline:82554",
-   "tg:interfaxonline:82555"
+   "tg:interfaxonline:82555",
+   "tg:interfaxonline:82556",
+   "tg:interfaxonline:82557"
   ]
  },
  "rate_samples": [
@@ -1178,14 +1178,14 @@
    "ts": 1796424910.2693307,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1796443187.411479,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "dd365d67339b602a",
-  "tg:banksta:104905",
-  "tg:interfaxonline:81202",
-  "efc9777039177809",
-  "tg:markettwits:392213",
   "tg:banksta:104912",
   "d022334914892cff",
   "1b2a72594f15689a",
@@ -1680,7 +1680,12 @@
   "5c9f45e42e64da59",
   "4e9543218655a340",
   "tg:banksta:106896",
-  "tg:banksta:106894"
+  "tg:banksta:106894",
+  "95e2b3de6c40a5f9",
+  "4d58083707d3a760",
+  "547d264813e6557c",
+  "e31abfd1f3debb75",
+  "9255533094b567e7"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1718,6 +1723,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1796424936.3414729
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Стоимость биткоина опустилась ниже 50 тысяч долларов",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796443203.945617
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Курс юаня на Мосбирже за неделю подрос на 10 копеек",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796443205.7653973
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Выручка МГКЛ по РСБУ за 9 месяцев выросла до 1,97 млрд…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796443207.6186333
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Юань на Мосбирже завершил неделю ростом до 12,41 рубля",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796443209.454909
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Банк России снова повысил курс доллара до 83 рублей",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796443211.2723842
   }
  ],
  "recent_news": [
