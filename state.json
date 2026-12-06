@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-05",
  "posted": [
-  "1fbe4248b41fafb0",
-  "c979f325fca23036",
-  "081c06fc9f7b0d86",
-  "d46d72f4e67228f4",
-  "89c4d5801efb1b9b",
   "7defc64631b02e9c",
   "0fdcd4b8a37e16e1",
   "8b4df829d47033c4",
@@ -501,7 +496,12 @@
   "d2a8ae929fdb6690",
   "f5fa4361d7e713b2",
   "70eae80b6fcb799c",
-  "34c2b467e1fa3c56"
+  "34c2b467e1fa3c56",
+  "f13da2649102bf23",
+  "37470634f1154a89",
+  "96cdbfcb9af8718a",
+  "a229071ee5ea2995",
+  "a0af76b9072ebca0"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -768,11 +768,6 @@
    "tg:xtxixty:7080"
   ],
   "banksta": [
-   "tg:banksta:106678",
-   "tg:banksta:106679",
-   "tg:banksta:106680",
-   "tg:banksta:106681",
-   "tg:banksta:106683",
    "tg:banksta:106760",
    "tg:banksta:106762",
    "tg:banksta:106763",
@@ -867,7 +862,12 @@
    "tg:banksta:106949",
    "tg:banksta:106953",
    "tg:banksta:106954",
-   "tg:banksta:106955"
+   "tg:banksta:106955",
+   "tg:banksta:106956",
+   "tg:banksta:106957",
+   "tg:banksta:106958",
+   "tg:banksta:106959",
+   "tg:banksta:106960"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84587",
@@ -1074,9 +1074,6 @@
    "tg:rbc_news:162122"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82404",
-   "tg:interfaxonline:82405",
-   "tg:interfaxonline:82406",
    "tg:interfaxonline:82407",
    "tg:interfaxonline:82408",
    "tg:interfaxonline:82409",
@@ -1173,7 +1170,10 @@
    "tg:interfaxonline:82582",
    "tg:interfaxonline:82583",
    "tg:interfaxonline:82584",
-   "tg:interfaxonline:82585"
+   "tg:interfaxonline:82585",
+   "tg:interfaxonline:82586",
+   "tg:interfaxonline:82587",
+   "tg:interfaxonline:82588"
   ]
  },
  "rate_samples": [
@@ -1181,14 +1181,14 @@
    "ts": 1796505323.544121,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1796523749.6680055,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "f8c2aabfb580304e",
-  "f64da0b4c4dc921a",
-  "tg:markettwits:392237",
-  "1fbe4248b41fafb0",
-  "c979f325fca23036",
   "081c06fc9f7b0d86",
   "d46d72f4e67228f4",
   "89c4d5801efb1b9b",
@@ -1683,7 +1683,12 @@
   "d2a8ae929fdb6690",
   "f5fa4361d7e713b2",
   "70eae80b6fcb799c",
-  "34c2b467e1fa3c56"
+  "34c2b467e1fa3c56",
+  "f13da2649102bf23",
+  "37470634f1154a89",
+  "96cdbfcb9af8718a",
+  "a229071ee5ea2995",
+  "a0af76b9072ebca0"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1721,6 +1726,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1796505351.770116
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Официальные курсы валют на 5 декабря: ¥ — ₽12,4365, $ —…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796523774.191697
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "За второе полугодие Роснефть может выплатить около 26…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796523776.1649745
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Доллар упал после неожиданного сокращения числа рабочих…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796523778.1855516
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Пентагон потратил миллиарды долларов на разработку…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796523780.152259
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "ВТБ повысил максимальную ставку по рублевым вкладам",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796523782.1199954
   }
  ],
  "recent_news": [
