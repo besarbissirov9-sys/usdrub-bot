@@ -1,12 +1,7 @@
 {
  "last_rate": 80.81,
- "summary_date": "2026-12-07",
+ "summary_date": "2026-12-08",
  "posted": [
-  "37ab36618be5a790",
-  "cfd701703e458064",
-  "c91f66b21c9e1c57",
-  "b775580d7ab19d9f",
-  "6ada3616b1f0e61b",
   "c2176c51d33b31d0",
   "c0e919f495f7f41b",
   "6c023a89b64529fd",
@@ -501,31 +496,16 @@
   "8e7edd567ea35ea1",
   "tg:markettwits:396271",
   "0b80c91ac7fd3eeb",
-  "71e477152ad214ea"
+  "71e477152ad214ea",
+  "tg:interfaxonline:82658",
+  "43a7a8b4d796d4e5",
+  "88631094f60353db",
+  "tg:banksta:107108",
+  "5f7744be280508a9"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:396045",
-   "tg:markettwits:396046",
-   "tg:markettwits:396047",
-   "tg:markettwits:396049",
-   "tg:markettwits:396050",
-   "tg:markettwits:396051",
-   "tg:markettwits:396052",
-   "tg:markettwits:396053",
-   "tg:markettwits:396055",
-   "tg:markettwits:396056",
-   "tg:markettwits:396057",
-   "tg:markettwits:396058",
-   "tg:markettwits:396059",
-   "tg:markettwits:396060",
-   "tg:markettwits:396061",
-   "tg:markettwits:396062",
-   "tg:markettwits:396063",
-   "tg:markettwits:396064",
-   "tg:markettwits:396065",
-   "tg:markettwits:396066",
    "tg:markettwits:396067",
    "tg:markettwits:396069",
    "tg:markettwits:396070",
@@ -605,10 +585,29 @@
    "tg:markettwits:396280",
    "tg:markettwits:396281",
    "tg:markettwits:396282",
-   "tg:markettwits:396271"
+   "tg:markettwits:396271",
+   "tg:markettwits:396315",
+   "tg:markettwits:396316",
+   "tg:markettwits:396317",
+   "tg:markettwits:396318",
+   "tg:markettwits:396319",
+   "tg:markettwits:396320",
+   "tg:markettwits:396321",
+   "tg:markettwits:396322",
+   "tg:markettwits:396323",
+   "tg:markettwits:396324",
+   "tg:markettwits:396325",
+   "tg:markettwits:396326",
+   "tg:markettwits:396327",
+   "tg:markettwits:396328",
+   "tg:markettwits:396329",
+   "tg:markettwits:396330",
+   "tg:markettwits:396331",
+   "tg:markettwits:396332",
+   "tg:markettwits:396333",
+   "tg:markettwits:396334"
   ],
   "russianmacro": [
-   "tg:russianmacro:23705",
    "tg:russianmacro:23706",
    "tg:russianmacro:23701",
    "tg:russianmacro:23711",
@@ -707,7 +706,8 @@
    "tg:russianmacro:23829",
    "tg:russianmacro:23830",
    "tg:russianmacro:23815",
-   "tg:russianmacro:23820"
+   "tg:russianmacro:23820",
+   "tg:russianmacro:23834"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -769,20 +769,6 @@
    "tg:xtxixty:7081"
   ],
   "banksta": [
-   "tg:banksta:106894",
-   "tg:banksta:106909",
-   "tg:banksta:106910",
-   "tg:banksta:106911",
-   "tg:banksta:106912",
-   "tg:banksta:106913",
-   "tg:banksta:106916",
-   "tg:banksta:106918",
-   "tg:banksta:106919",
-   "tg:banksta:106920",
-   "tg:banksta:106922",
-   "tg:banksta:106923",
-   "tg:banksta:106924",
-   "tg:banksta:106927",
    "tg:banksta:106929",
    "tg:banksta:106930",
    "tg:banksta:106931",
@@ -868,16 +854,23 @@
    "tg:banksta:107089",
    "tg:banksta:107090",
    "tg:banksta:107093",
-   "tg:banksta:107083"
+   "tg:banksta:107083",
+   "tg:banksta:107094",
+   "tg:banksta:107096",
+   "tg:banksta:107098",
+   "tg:banksta:107100",
+   "tg:banksta:107101",
+   "tg:banksta:107102",
+   "tg:banksta:107103",
+   "tg:banksta:107104",
+   "tg:banksta:107106",
+   "tg:banksta:107107",
+   "tg:banksta:107109",
+   "tg:banksta:107110",
+   "tg:banksta:107111",
+   "tg:banksta:107108"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:84642",
-   "tg:cbrstocks:84643",
-   "tg:cbrstocks:84645",
-   "tg:cbrstocks:84646",
-   "tg:cbrstocks:84647",
-   "tg:cbrstocks:84648",
-   "tg:cbrstocks:84683",
    "tg:cbrstocks:84684",
    "tg:cbrstocks:84685",
    "tg:cbrstocks:84686",
@@ -970,25 +963,16 @@
    "tg:cbrstocks:84807",
    "tg:cbrstocks:84808",
    "tg:cbrstocks:84809",
-   "tg:cbrstocks:84810"
+   "tg:cbrstocks:84810",
+   "tg:cbrstocks:84813",
+   "tg:cbrstocks:84815",
+   "tg:cbrstocks:84816",
+   "tg:cbrstocks:84817",
+   "tg:cbrstocks:84818",
+   "tg:cbrstocks:84819",
+   "tg:cbrstocks:84820"
   ],
   "rbc_news": [
-   "tg:rbc_news:162091",
-   "tg:rbc_news:162092",
-   "tg:rbc_news:162093",
-   "tg:rbc_news:162094",
-   "tg:rbc_news:162095",
-   "tg:rbc_news:162097",
-   "tg:rbc_news:162098",
-   "tg:rbc_news:162100",
-   "tg:rbc_news:162101",
-   "tg:rbc_news:162102",
-   "tg:rbc_news:162103",
-   "tg:rbc_news:162104",
-   "tg:rbc_news:162105",
-   "tg:rbc_news:162106",
-   "tg:rbc_news:162107",
-   "tg:rbc_news:162108",
    "tg:rbc_news:162109",
    "tg:rbc_news:162110",
    "tg:rbc_news:162111",
@@ -1072,20 +1056,25 @@
    "tg:rbc_news:162219",
    "tg:rbc_news:162220",
    "tg:rbc_news:162221",
-   "tg:rbc_news:162222"
+   "tg:rbc_news:162222",
+   "tg:rbc_news:162223",
+   "tg:rbc_news:162224",
+   "tg:rbc_news:162225",
+   "tg:rbc_news:162226",
+   "tg:rbc_news:162227",
+   "tg:rbc_news:162228",
+   "tg:rbc_news:162229",
+   "tg:rbc_news:162230",
+   "tg:rbc_news:162231",
+   "tg:rbc_news:162232",
+   "tg:rbc_news:162233",
+   "tg:rbc_news:162234",
+   "tg:rbc_news:162235",
+   "tg:rbc_news:162236",
+   "tg:rbc_news:162237",
+   "tg:rbc_news:162238"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82532",
-   "tg:interfaxonline:82533",
-   "tg:interfaxonline:82534",
-   "tg:interfaxonline:82535",
-   "tg:interfaxonline:82536",
-   "tg:interfaxonline:82538",
-   "tg:interfaxonline:82539",
-   "tg:interfaxonline:82540",
-   "tg:interfaxonline:82541",
-   "tg:interfaxonline:82542",
-   "tg:interfaxonline:82543",
    "tg:interfaxonline:82544",
    "tg:interfaxonline:82545",
    "tg:interfaxonline:82546",
@@ -1174,22 +1163,28 @@
    "tg:interfaxonline:82639",
    "tg:interfaxonline:82640",
    "tg:interfaxonline:82643",
-   "tg:interfaxonline:82644"
+   "tg:interfaxonline:82644",
+   "tg:interfaxonline:82645",
+   "tg:interfaxonline:82646",
+   "tg:interfaxonline:82647",
+   "tg:interfaxonline:82648",
+   "tg:interfaxonline:82649",
+   "tg:interfaxonline:82650",
+   "tg:interfaxonline:82651",
+   "tg:interfaxonline:82652",
+   "tg:interfaxonline:82655",
+   "tg:interfaxonline:82657",
+   "tg:interfaxonline:82658"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1796683514.2204895,
+   "ts": 1796716422.700199,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:rbc_news:160186",
-  "b40444a1be8849ce",
-  "tg:banksta:104971",
-  "37ab36618be5a790",
-  "cfd701703e458064",
   "c91f66b21c9e1c57",
   "b775580d7ab19d9f",
   "6ada3616b1f0e61b",
@@ -1684,7 +1679,12 @@
   "8e7edd567ea35ea1",
   "tg:markettwits:396271",
   "0b80c91ac7fd3eeb",
-  "71e477152ad214ea"
+  "71e477152ad214ea",
+  "tg:interfaxonline:82658",
+  "43a7a8b4d796d4e5",
+  "88631094f60353db",
+  "tg:banksta:107108",
+  "5f7744be280508a9"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1722,14 +1722,44 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1796683537.523645
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "✔️Завершена проходка перегонных тоннелей на участке…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796716441.5020547
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Цены на газ в Европе превысили 850 долларов за тысячу кубов",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796716443.3576016
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Курс юаня превысил 12,5 рубля впервые почти за 2 месяца",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796716445.2308831
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Новогодний мегарозыгрыш от Сбера. Сбер запустил новогодний…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796716447.1758235
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Курс юаня на Мосбирже превысил 12,5 рубля впервые с 16…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1796716449.1712978
   }
  ],
  "recent_news": [
-  {
-   "title": "Топовый фикс — 18% и AA-рейтинг. Полный разбор облигаций Авто Финанс Банк 001Р-20",
-   "text": "Топовый фикс — 18% и AA-рейтинг. Полный разбор облигаций Авто Финанс Банк 001Р-20 АО «Авто Финанс Банк» — специализированный автомобильный банк и один из лидеров российского рынка автокредитования. Это бывший РН Банк (Renault-Nissan), который в 2023 году выкупил АвтоВАЗ (в связке с Ростехом, которому принадлежит 32,3% АвтоВАЗа). Выдает… АО «Авто Финанс Банк» — специализированный автомобильный банк и один из лидеров российского рынка автокредитования. Это бывший РН Банк (Renault-Nissan), который в 2023 году выкупил АвтоВАЗ (в связке с Ростехом, которому принадлежит 32,3% АвтоВАЗа). Выдает…",
-   "ts": 1796292520.18176
-  },
   {
    "title": "Большинство аналитиков прогнозируют снижения цен на Brent до $70–80 за баррель в 2027 году на фоне восстановления поставок с Ближнего Востока и риска…",
    "text": "Большинство аналитиков прогнозируют снижения цен на Brent до $70–80 за баррель в 2027 году на фоне восстановления поставок с Ближнего Востока и риска профицита предложения — РБК Большинство аналитиков прогнозируют снижения цен на Brent до $70–80 за баррель в 2027 году на фоне восстановления поставок с Ближнего Востока и риска профицита предложения — РБК Большинство аналитиков прогнозируют снижения цен на Brent до $70–80 за баррель в 2027 году на фоне восстановления поставок с Ближнего Востока и риска профицита предложения — РБК",
@@ -1924,6 +1954,11 @@
    "title": "БКС прогнозирует возобновление снижения ключевой ставки ЦБ во втором квартале 2027 года: с текущих 14% до 13,5% к концу первого полугодия и до 12,5% к концу…",
    "text": "БКС прогнозирует возобновление снижения ключевой ставки ЦБ во втором квартале 2027 года: с текущих 14% до 13,5% к концу первого полугодия и до 12,5% к концу года БКС прогнозирует возобновление снижения ключевой ставки ЦБ во втором квартале 2027 года: с текущих 14% до 13,5% к концу первого полугодия и до 12,5% к концу года БКС прогнозирует возобновление снижения ключевой ставки ЦБ во втором квартале 2027 года: с текущих 14% до 13,5% к концу первого полугодия и до 12,5% к концу года",
    "ts": 1796683537.5245574
+  },
+  {
+   "title": "Фокус недели #ФН Вторник, 8 декабря ЛУКОЙЛ: последний день с дивидендом 535 ₽ на акцию за 9мес2026 #LKOH #Нефтянка 🇨🇳 Китай: предварительные данные по…",
+   "text": "Фокус недели #ФН Вторник, 8 декабря ЛУКОЙЛ: последний день с дивидендом 535 ₽ на акцию за 9мес2026 #LKOH #Нефтянка 🇨🇳 Китай: предварительные данные по экспорту и импорту за ноябрь #Макро 🇺🇸 Минэнерго США: краткосрочный прогноз по рынку нефти Среда, 9 декабря Сбер: финансовые результаты за 11мес2026… Фокус недели #ФН Вторник, 8 декабря ЛУКОЙЛ: последний день с дивидендом 535 ₽ на акцию за 9мес2026 #LKOH #Нефтянка 🇨🇳 Китай: предварительные данные по экспорту и импорту за ноябрь #Макро 🇺🇸 Минэнерго США: краткосрочный прогноз по рынку нефти Среда,… Фокус недели #ФН Вторник, 8 декабря ЛУКОЙЛ:…",
+   "ts": 1796716449.1716793
   }
  ],
  "cbr_next": "2026-12-05",
