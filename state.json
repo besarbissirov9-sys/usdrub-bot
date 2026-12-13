@@ -1,12 +1,7 @@
 {
  "last_rate": 80.81,
- "summary_date": "2026-12-12",
+ "summary_date": "2026-12-13",
  "posted": [
-  "021b2694291d9207",
-  "1edd5a5f7f1ecd60",
-  "54ca7520924a852b",
-  "18fdd1ce9c527f1f",
-  "tg:rbc_news:160261",
   "f5ea7709046320ff",
   "905003ca81835540",
   "748e436ee719b1b0",
@@ -501,28 +496,16 @@
   "tg:banksta:107472",
   "77abfba872651edd",
   "c6fef4c0211d43a7",
-  "580a29eaa8551857"
+  "580a29eaa8551857",
+  "tg:markettwits:397000",
+  "5eb64a85660f85ba",
+  "5e1020fe333fde22",
+  "f7e6447a55b54aeb",
+  "211effedb8f29379"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:396597",
-   "tg:markettwits:396598",
-   "tg:markettwits:396599",
-   "tg:markettwits:396600",
-   "tg:markettwits:396602",
-   "tg:markettwits:396604",
-   "tg:markettwits:396605",
-   "tg:markettwits:396606",
-   "tg:markettwits:396607",
-   "tg:markettwits:396608",
-   "tg:markettwits:396670",
-   "tg:markettwits:396671",
-   "tg:markettwits:396672",
-   "tg:markettwits:396673",
-   "tg:markettwits:396674",
-   "tg:markettwits:396675",
-   "tg:markettwits:396676",
    "tg:markettwits:396677",
    "tg:markettwits:396678",
    "tg:markettwits:396679",
@@ -605,7 +588,24 @@
    "tg:markettwits:396983",
    "tg:markettwits:396984",
    "tg:markettwits:396985",
-   "tg:markettwits:396986"
+   "tg:markettwits:396986",
+   "tg:markettwits:396987",
+   "tg:markettwits:396988",
+   "tg:markettwits:396989",
+   "tg:markettwits:396990",
+   "tg:markettwits:396991",
+   "tg:markettwits:396992",
+   "tg:markettwits:396993",
+   "tg:markettwits:396995",
+   "tg:markettwits:396996",
+   "tg:markettwits:396997",
+   "tg:markettwits:396998",
+   "tg:markettwits:396999",
+   "tg:markettwits:397001",
+   "tg:markettwits:397002",
+   "tg:markettwits:397003",
+   "tg:markettwits:397004",
+   "tg:markettwits:397000"
   ],
   "russianmacro": [
    "tg:russianmacro:23731",
@@ -778,15 +778,6 @@
    "tg:xtxixty:7095"
   ],
   "banksta": [
-   "tg:banksta:107147",
-   "tg:banksta:107149",
-   "tg:banksta:107150",
-   "tg:banksta:107153",
-   "tg:banksta:107154",
-   "tg:banksta:107155",
-   "tg:banksta:107156",
-   "tg:banksta:107157",
-   "tg:banksta:107159",
    "tg:banksta:107161",
    "tg:banksta:107152",
    "tg:banksta:107162",
@@ -877,10 +868,18 @@
    "tg:banksta:107476",
    "tg:banksta:107477",
    "tg:banksta:107478",
-   "tg:banksta:107472"
+   "tg:banksta:107472",
+   "tg:banksta:107479",
+   "tg:banksta:107480",
+   "tg:banksta:107481",
+   "tg:banksta:107482",
+   "tg:banksta:107484",
+   "tg:banksta:107485",
+   "tg:banksta:107486",
+   "tg:banksta:107488",
+   "tg:banksta:107489"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:84777",
    "tg:cbrstocks:84779",
    "tg:cbrstocks:84780",
    "tg:cbrstocks:84781",
@@ -979,23 +978,10 @@
    "tg:cbrstocks:84939",
    "tg:cbrstocks:84940",
    "tg:cbrstocks:84946",
-   "tg:cbrstocks:84947"
+   "tg:cbrstocks:84947",
+   "tg:cbrstocks:84928"
   ],
   "rbc_news": [
-   "tg:rbc_news:162365",
-   "tg:rbc_news:162367",
-   "tg:rbc_news:162368",
-   "tg:rbc_news:162369",
-   "tg:rbc_news:162370",
-   "tg:rbc_news:162371",
-   "tg:rbc_news:162372",
-   "tg:rbc_news:162373",
-   "tg:rbc_news:162375",
-   "tg:rbc_news:162384",
-   "tg:rbc_news:162385",
-   "tg:rbc_news:162386",
-   "tg:rbc_news:162387",
-   "tg:rbc_news:162388",
    "tg:rbc_news:162389",
    "tg:rbc_news:162390",
    "tg:rbc_news:162391",
@@ -1081,22 +1067,23 @@
    "tg:rbc_news:162620",
    "tg:rbc_news:162621",
    "tg:rbc_news:162622",
-   "tg:rbc_news:162623"
+   "tg:rbc_news:162623",
+   "tg:rbc_news:162624",
+   "tg:rbc_news:162625",
+   "tg:rbc_news:162626",
+   "tg:rbc_news:162627",
+   "tg:rbc_news:162628",
+   "tg:rbc_news:162629",
+   "tg:rbc_news:162632",
+   "tg:rbc_news:162633",
+   "tg:rbc_news:162634",
+   "tg:rbc_news:162635",
+   "tg:rbc_news:162636",
+   "tg:rbc_news:162637",
+   "tg:rbc_news:162638",
+   "tg:rbc_news:162639"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82721",
-   "tg:interfaxonline:82722",
-   "tg:interfaxonline:82723",
-   "tg:interfaxonline:82724",
-   "tg:interfaxonline:82725",
-   "tg:interfaxonline:82727",
-   "tg:interfaxonline:82728",
-   "tg:interfaxonline:82729",
-   "tg:interfaxonline:82730",
-   "tg:interfaxonline:82731",
-   "tg:interfaxonline:82733",
-   "tg:interfaxonline:82734",
-   "tg:interfaxonline:82735",
    "tg:interfaxonline:82736",
    "tg:interfaxonline:82737",
    "tg:interfaxonline:82738",
@@ -1183,22 +1170,30 @@
    "tg:interfaxonline:82897",
    "tg:interfaxonline:82898",
    "tg:interfaxonline:82899",
-   "tg:interfaxonline:82900"
+   "tg:interfaxonline:82900",
+   "tg:interfaxonline:82901",
+   "tg:interfaxonline:82902",
+   "tg:interfaxonline:82903",
+   "tg:interfaxonline:82904",
+   "tg:interfaxonline:82905",
+   "tg:interfaxonline:82906",
+   "tg:interfaxonline:82907",
+   "tg:interfaxonline:82908",
+   "tg:interfaxonline:82909",
+   "tg:interfaxonline:82910",
+   "tg:interfaxonline:82911",
+   "tg:interfaxonline:82912",
+   "tg:interfaxonline:82913"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797118836.0293672,
+   "ts": 1797157143.9613707,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:markettwits:392441",
-  "e182d39cbe7f0d8a",
-  "261c68e8f76817eb",
-  "021b2694291d9207",
-  "1edd5a5f7f1ecd60",
   "54ca7520924a852b",
   "18fdd1ce9c527f1f",
   "tg:rbc_news:160261",
@@ -1693,7 +1688,12 @@
   "tg:banksta:107472",
   "77abfba872651edd",
   "c6fef4c0211d43a7",
-  "580a29eaa8551857"
+  "580a29eaa8551857",
+  "tg:markettwits:397000",
+  "5eb64a85660f85ba",
+  "5e1020fe333fde22",
+  "f7e6447a55b54aeb",
+  "211effedb8f29379"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1731,14 +1731,44 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797118883.3787243
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "⬆️🇺🇸#fx #дкп #сша Индекс доллара США (DXY) продолжает рост…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797157165.649743
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Банк России держит доллар по 82 рубля третий день подряд",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797157167.5476713
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Банк России обозначил официальный курс юаня, доллара и…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797157169.445187
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "ЦБ повысил официальный курс доллара на 12 декабря до…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797157171.454907
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Официальные курсы валют на 12 декабря: ¥ — ₽12,3578, $ —…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797157173.4319522
   }
  ],
  "recent_news": [
-  {
-   "title": "«Софтлайн» ожидает рост оборота в 2027 году до 170-180 млрд рублей",
-   "text": "«Софтлайн» ожидает рост оборота в 2027 году до 170-180 млрд рублей Компания прогнозирует рост скорректированной EBITDA в 2027 году не менее чем в 1,5 раза относительно прогноза на 2026 год... Компания прогнозирует рост скорректированной EBITDA в 2027 году не менее чем в 1,5 раза относительно прогноза на 2026 год...",
-   "ts": 1796888427.3964732
-  },
   {
    "title": "«СберИнвестиции» прогнозируют ближайшее снижение ставки ЦБ во второй половине 2027 года",
    "text": "«СберИнвестиции» прогнозируют ближайшее снижение ставки ЦБ во второй половине 2027 года По их оценкам, на конец следующего года ключевая ставка ЦБ составит 13%... По их оценкам, на конец следующего года ключевая ставка ЦБ составит 13%...",
@@ -1933,6 +1963,11 @@
    "title": "Индекс Мосбиржи снова не растет, зимний дивидендный сезон, отчет Сбера, размещения облигаций в обзоре главных событий недели",
    "text": "Индекс Мосбиржи снова не растет, зимний дивидендный сезон, отчет Сбера, размещения облигаций в обзоре главных событий недели Всем субботний привет, это традиционный обзор главных новостей за неделю! Изменения индексов, зимний дивидендный сезон, отчеты, первичные размещения облигаций и другие важные новости фондового рынка и не только — читайте, вдруг вы что-то пропустили. Данная… Всем субботний привет, это традиционный обзор главных новостей за неделю! Изменения индексов, зимний дивидендный сезон, отчеты, первичные размещения облигаций и другие важные новости фондового рынка и не только —…",
    "ts": 1797118883.3793743
+  },
+  {
+   "title": "🚀 Ралли Санта-Клауса продолжается, доходность ОФЗ ещё выше. Дивиденды, разгон инфляции. Воскресный инвестдайджест",
+   "text": "🚀 Ралли Санта-Клауса продолжается, доходность ОФЗ ещё выше. Дивиденды, разгон инфляции. Воскресный инвестдайджест Всем предновогоднего настроения, дамы и господа! Санта-Клаус на этой неделе решил взять ещё чуть побольше разгона, чтобы во второй половине декабря ралли получилось по красоте. Зато Минфин и Росстат начали радовать подарками заранее. ОФЗ стали давать ещё… Всем предновогоднего настроения, дамы и господа! Санта-Клаус на этой неделе решил взять ещё чуть побольше разгона, чтобы во второй половине декабря ралли получилось по красоте. Зато Минфин и Росстат начали радовать подарками…",
+   "ts": 1797157173.4323635
   }
  ],
  "cbr_next": "2026-12-12",
