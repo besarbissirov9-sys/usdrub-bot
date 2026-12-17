@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-17",
  "posted": [
-  "c666e3cdd7a25f98",
-  "7435caae065a5728",
-  "6cff36086fda9696",
-  "ce4c3a347131f04a",
-  "db47a1be532dae2a",
   "bc5ae7404774ec42",
   "108d944f500f11e4",
   "tg:banksta:105238",
@@ -501,13 +496,16 @@
   "3fc6f04e541016ec",
   "c8c397ab58c8b95c",
   "c899b8c65507f120",
-  "f853eb03803eb383"
+  "f853eb03803eb383",
+  "4c4e8c4a13d95fc0",
+  "6b6029a12085365e",
+  "87e9a70f7afad515",
+  "246af03481e2db5e",
+  "da0aa52fbf7c42b7"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397282",
-   "tg:markettwits:397362",
    "tg:markettwits:397363",
    "tg:markettwits:397364",
    "tg:markettwits:397365",
@@ -605,7 +603,9 @@
    "tg:markettwits:397666",
    "tg:markettwits:397667",
    "tg:markettwits:397668",
-   "tg:markettwits:397669"
+   "tg:markettwits:397669",
+   "tg:markettwits:397670",
+   "tg:markettwits:397671"
   ],
   "russianmacro": [
    "tg:russianmacro:23751",
@@ -783,15 +783,6 @@
    "tg:xtxixty:7115"
   ],
   "banksta": [
-   "tg:banksta:107575",
-   "tg:banksta:107576",
-   "tg:banksta:107630",
-   "tg:banksta:107631",
-   "tg:banksta:107634",
-   "tg:banksta:107637",
-   "tg:banksta:107638",
-   "tg:banksta:107639",
-   "tg:banksta:107641",
    "tg:banksta:107642",
    "tg:banksta:107643",
    "tg:banksta:107644",
@@ -882,7 +873,16 @@
    "tg:banksta:107833",
    "tg:banksta:107834",
    "tg:banksta:107835",
-   "tg:banksta:107836"
+   "tg:banksta:107836",
+   "tg:banksta:107837",
+   "tg:banksta:107838",
+   "tg:banksta:107839",
+   "tg:banksta:107840",
+   "tg:banksta:107846",
+   "tg:banksta:107847",
+   "tg:banksta:107848",
+   "tg:banksta:107850",
+   "tg:banksta:107851"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84934",
@@ -987,7 +987,6 @@
    "tg:cbrstocks:85082"
   ],
   "rbc_news": [
-   "tg:rbc_news:162781",
    "tg:rbc_news:162782",
    "tg:rbc_news:162783",
    "tg:rbc_news:162784",
@@ -1086,12 +1085,10 @@
    "tg:rbc_news:162963",
    "tg:rbc_news:162964",
    "tg:rbc_news:162965",
-   "tg:rbc_news:162968"
+   "tg:rbc_news:162968",
+   "tg:rbc_news:162969"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82929",
-   "tg:interfaxonline:82930",
-   "tg:interfaxonline:82931",
    "tg:interfaxonline:82932",
    "tg:interfaxonline:82933",
    "tg:interfaxonline:82934",
@@ -1188,27 +1185,25 @@
    "tg:interfaxonline:83124",
    "tg:interfaxonline:83125",
    "tg:interfaxonline:83127",
-   "tg:interfaxonline:83128"
+   "tg:interfaxonline:83128",
+   "tg:interfaxonline:83129",
+   "tg:interfaxonline:83130",
+   "tg:interfaxonline:83131"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797525936.580074,
+   "ts": 1797540569.565693,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797540569.565693,
+   "ts": 1797551804.7455223,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "6141406c2dcdc7f0",
-  "c666e3cdd7a25f98",
-  "7435caae065a5728",
-  "6cff36086fda9696",
-  "ce4c3a347131f04a",
   "db47a1be532dae2a",
   "bc5ae7404774ec42",
   "108d944f500f11e4",
@@ -1703,184 +1698,49 @@
   "3fc6f04e541016ec",
   "c8c397ab58c8b95c",
   "c899b8c65507f120",
-  "f853eb03803eb383"
+  "f853eb03803eb383",
+  "4c4e8c4a13d95fc0",
+  "6b6029a12085365e",
+  "87e9a70f7afad515",
+  "246af03481e2db5e",
+  "da0aa52fbf7c42b7"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-17",
-   "headline": "Курьерам в России в ноябре предлагали зарплату более 152…",
+   "date": "2026-12-18",
+   "headline": "В \"СберНПФ\" рассказали, как получить более 100 тысяч…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797463980.2711554
+   "ts": 1797551830.89314
   },
   {
-   "date": "2026-12-17",
-   "headline": "⬆️🇺🇸#USD #акции #крипто Продолжается сильный рост в…",
+   "date": "2026-12-18",
+   "headline": "Дания заказала у Норвегии дальнобойные ракеты JSM за 238…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797463982.2006693
+   "ts": 1797551832.9048824
   },
   {
-   "date": "2026-12-17",
-   "headline": "Бессент уверен, что доллар сохранит статус мировой…",
+   "date": "2026-12-18",
+   "headline": "Raytheon получила контракт на 1,9 миллиарда долларов на…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797463984.1051986
+   "ts": 1797551834.8916934
   },
   {
-   "date": "2026-12-17",
-   "headline": "В проект бюджета Ирака заложили цену нефти в 58 долларов…",
+   "date": "2026-12-18",
+   "headline": "Росавиации выделили 1,3 миллиарда рублей на возмещение…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797463986.08549
+   "ts": 1797551836.9145148
   },
   {
-   "date": "2026-12-17",
-   "headline": "Бессент: США обеспечили статус доллара как резервной…",
+   "date": "2026-12-18",
+   "headline": "Двух борцов с коррупцией задержали в Белгороде за взятку в…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797463988.0124202
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Евро падает не только к доллару, но и по отношению к иене.…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797478182.5461066
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Deutsche Bank: доллар скорректируется, но прогноз на 2027…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797478184.4921744
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Миллиардер Рэй Далио: США девальвируют доллар вместо того,…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797478186.4515321
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Google выплатит миллиард долларов для урегулирования…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797478188.3963299
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Канадский доллар упал до минимума с марта 2025 на фоне…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797478190.343258
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Суд подтвердил взыскание с производителя фильмов 90…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797502882.5623152
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "В 2026 году наиболее доходными стали ПИФы рублевых…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797502884.6158936
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Комитет Госдумы одобрил штрафы до 10 млн рублей за майнинг…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797502886.653816
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Курс юаня к рублю на Мосбирже снижается",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797502888.7267253
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Инвестиционный портфель Дальнего Востока может вырасти на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797502890.808586
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Рубль вырос к юаню в ожидании более жесткого сигнала ЦБ",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797525969.1890666
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "«Надо брать, когда все плачут»: индекс Мосбиржи, идеи в…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797525971.2344942
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Рубль в четверг подрос в паре с юанем на фоне активно…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797525973.2977347
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Рубль в четверг подрос к юаню на фоне активно дорожающей…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797525975.4141212
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Меры экономии средств на вооружения позволили сохранить…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797525977.5018637
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "ВРП Калмыкии с 2019 года вырос до 246 миллиардов рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797540587.100063
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Канадский доллар показывает лучший день за две недели",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797540589.0234976
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Хакеры потребовали 1,55 миллиона долларов от четырех…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797540590.9239295
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Объем краж криптовалюты в мире достиг рекордных 10…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797540592.8421903
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "МРОТ в Петербурге вырастет с 1 января до 33,55 тысячи рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797540594.733676
+   "ts": 1797551838.9553077
   }
  ],
  "recent_news": [
