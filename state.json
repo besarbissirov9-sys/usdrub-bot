@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-17",
  "posted": [
-  "tg:markettwits:392783",
-  "b9ff6a1c7f0106f4",
-  "6a2ed7a92984ca52",
-  "63b49a2d8e2e994d",
-  "6141406c2dcdc7f0",
   "c666e3cdd7a25f98",
   "7435caae065a5728",
   "6cff36086fda9696",
@@ -501,23 +496,16 @@
   "2d452ee29b940b9e",
   "tg:interfaxonline:83121",
   "2d119b03da6ba7f3",
-  "d8b7d655e0c1b9ea"
+  "d8b7d655e0c1b9ea",
+  "f73e76dd28900462",
+  "3fc6f04e541016ec",
+  "c8c397ab58c8b95c",
+  "c899b8c65507f120",
+  "f853eb03803eb383"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397267",
-   "tg:markettwits:397268",
-   "tg:markettwits:397269",
-   "tg:markettwits:397270",
-   "tg:markettwits:397271",
-   "tg:markettwits:397272",
-   "tg:markettwits:397273",
-   "tg:markettwits:397274",
-   "tg:markettwits:397275",
-   "tg:markettwits:397278",
-   "tg:markettwits:397280",
-   "tg:markettwits:397281",
    "tg:markettwits:397282",
    "tg:markettwits:397362",
    "tg:markettwits:397363",
@@ -605,7 +593,19 @@
    "tg:markettwits:397653",
    "tg:markettwits:397654",
    "tg:markettwits:397655",
-   "tg:markettwits:397656"
+   "tg:markettwits:397656",
+   "tg:markettwits:397658",
+   "tg:markettwits:397659",
+   "tg:markettwits:397660",
+   "tg:markettwits:397661",
+   "tg:markettwits:397662",
+   "tg:markettwits:397663",
+   "tg:markettwits:397664",
+   "tg:markettwits:397665",
+   "tg:markettwits:397666",
+   "tg:markettwits:397667",
+   "tg:markettwits:397668",
+   "tg:markettwits:397669"
   ],
   "russianmacro": [
    "tg:russianmacro:23751",
@@ -783,18 +783,6 @@
    "tg:xtxixty:7115"
   ],
   "banksta": [
-   "tg:banksta:107561",
-   "tg:banksta:107562",
-   "tg:banksta:107563",
-   "tg:banksta:107564",
-   "tg:banksta:107566",
-   "tg:banksta:107567",
-   "tg:banksta:107568",
-   "tg:banksta:107569",
-   "tg:banksta:107570",
-   "tg:banksta:107571",
-   "tg:banksta:107572",
-   "tg:banksta:107573",
    "tg:banksta:107575",
    "tg:banksta:107576",
    "tg:banksta:107630",
@@ -882,16 +870,21 @@
    "tg:banksta:107819",
    "tg:banksta:107820",
    "tg:banksta:107821",
-   "tg:banksta:107822"
+   "tg:banksta:107822",
+   "tg:banksta:107823",
+   "tg:banksta:107824",
+   "tg:banksta:107825",
+   "tg:banksta:107826",
+   "tg:banksta:107827",
+   "tg:banksta:107828",
+   "tg:banksta:107830",
+   "tg:banksta:107831",
+   "tg:banksta:107833",
+   "tg:banksta:107834",
+   "tg:banksta:107835",
+   "tg:banksta:107836"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:84940",
-   "tg:cbrstocks:84946",
-   "tg:cbrstocks:84947",
-   "tg:cbrstocks:84928",
-   "tg:cbrstocks:84927",
-   "tg:cbrstocks:84932",
-   "tg:cbrstocks:84933",
    "tg:cbrstocks:84934",
    "tg:cbrstocks:84968",
    "tg:cbrstocks:84969",
@@ -984,21 +977,16 @@
    "tg:cbrstocks:85071",
    "tg:cbrstocks:85072",
    "tg:cbrstocks:85073",
-   "tg:cbrstocks:85074"
+   "tg:cbrstocks:85074",
+   "tg:cbrstocks:85075",
+   "tg:cbrstocks:85076",
+   "tg:cbrstocks:85077",
+   "tg:cbrstocks:85079",
+   "tg:cbrstocks:85080",
+   "tg:cbrstocks:85081",
+   "tg:cbrstocks:85082"
   ],
   "rbc_news": [
-   "tg:rbc_news:162726",
-   "tg:rbc_news:162727",
-   "tg:rbc_news:162728",
-   "tg:rbc_news:162729",
-   "tg:rbc_news:162772",
-   "tg:rbc_news:162773",
-   "tg:rbc_news:162774",
-   "tg:rbc_news:162776",
-   "tg:rbc_news:162777",
-   "tg:rbc_news:162778",
-   "tg:rbc_news:162779",
-   "tg:rbc_news:162780",
    "tg:rbc_news:162781",
    "tg:rbc_news:162782",
    "tg:rbc_news:162783",
@@ -1086,13 +1074,21 @@
    "tg:rbc_news:162951",
    "tg:rbc_news:162952",
    "tg:rbc_news:162953",
-   "tg:rbc_news:162954"
+   "tg:rbc_news:162954",
+   "tg:rbc_news:162955",
+   "tg:rbc_news:162956",
+   "tg:rbc_news:162957",
+   "tg:rbc_news:162958",
+   "tg:rbc_news:162959",
+   "tg:rbc_news:162960",
+   "tg:rbc_news:162961",
+   "tg:rbc_news:162962",
+   "tg:rbc_news:162963",
+   "tg:rbc_news:162964",
+   "tg:rbc_news:162965",
+   "tg:rbc_news:162968"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82924",
-   "tg:interfaxonline:82925",
-   "tg:interfaxonline:82927",
-   "tg:interfaxonline:82928",
    "tg:interfaxonline:82929",
    "tg:interfaxonline:82930",
    "tg:interfaxonline:82931",
@@ -1188,7 +1184,11 @@
    "tg:interfaxonline:83115",
    "tg:interfaxonline:83117",
    "tg:interfaxonline:83122",
-   "tg:interfaxonline:83121"
+   "tg:interfaxonline:83121",
+   "tg:interfaxonline:83124",
+   "tg:interfaxonline:83125",
+   "tg:interfaxonline:83127",
+   "tg:interfaxonline:83128"
   ]
  },
  "rate_samples": [
@@ -1196,14 +1196,14 @@
    "ts": 1797525936.580074,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1797540569.565693,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "1266b092e239d4f7",
-  "tg:markettwits:392783",
-  "b9ff6a1c7f0106f4",
-  "6a2ed7a92984ca52",
-  "63b49a2d8e2e994d",
   "6141406c2dcdc7f0",
   "c666e3cdd7a25f98",
   "7435caae065a5728",
@@ -1698,7 +1698,12 @@
   "2d452ee29b940b9e",
   "tg:interfaxonline:83121",
   "2d119b03da6ba7f3",
-  "d8b7d655e0c1b9ea"
+  "d8b7d655e0c1b9ea",
+  "f73e76dd28900462",
+  "3fc6f04e541016ec",
+  "c8c397ab58c8b95c",
+  "c899b8c65507f120",
+  "f853eb03803eb383"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1841,6 +1846,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797525977.5018637
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "ВРП Калмыкии с 2019 года вырос до 246 миллиардов рублей",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797540587.100063
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Канадский доллар показывает лучший день за две недели",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797540589.0234976
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Хакеры потребовали 1,55 миллиона долларов от четырех…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797540590.9239295
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Объем краж криптовалюты в мире достиг рекордных 10…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797540592.8421903
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "МРОТ в Петербурге вырастет с 1 января до 33,55 тысячи рублей",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797540594.733676
   }
  ],
  "recent_news": [
@@ -2049,7 +2089,7 @@
  "week_cal": "2026-12-14",
  "week_poll": "2026-12-14",
  "week_chart": "2026-12-13",
- "digest_date": "2026-12-16",
+ "digest_date": "2026-12-17",
  "week_fc": "2026-12-11",
  "rate_remind": "2026-12-18"
 }
