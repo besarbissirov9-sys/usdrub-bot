@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-16",
  "posted": [
-  "dd0410ee7aa283d3",
-  "tg:interfaxonline:81402",
-  "59160c0bc0fcfe21",
-  "tg:interfaxonline:81420",
-  "32272136a1ef1eb3",
   "bf1fda4bf8898458",
   "2d448f7565b31567",
   "tg:cbrstocks:84086",
@@ -501,7 +496,12 @@
   "tg:markettwits:397507",
   "d52a160b177c9621",
   "24c4617123f4f48a",
-  "b975f13b6508833e"
+  "b975f13b6508833e",
+  "tg:banksta:107773",
+  "d316cfc77a6ee8a7",
+  "tg:banksta:107760",
+  "d75866ab76cdd27e",
+  "12d3691b6857a667"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -783,9 +783,6 @@
    "tg:xtxixty:7115"
   ],
   "banksta": [
-   "tg:banksta:107481",
-   "tg:banksta:107482",
-   "tg:banksta:107484",
    "tg:banksta:107485",
    "tg:banksta:107486",
    "tg:banksta:107488",
@@ -882,7 +879,10 @@
    "tg:banksta:107768",
    "tg:banksta:107769",
    "tg:banksta:107770",
-   "tg:banksta:107772"
+   "tg:banksta:107772",
+   "tg:banksta:107774",
+   "tg:banksta:107773",
+   "tg:banksta:107760"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84905",
@@ -1089,9 +1089,6 @@
    "tg:rbc_news:162906"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82903",
-   "tg:interfaxonline:82904",
-   "tg:interfaxonline:82905",
    "tg:interfaxonline:82906",
    "tg:interfaxonline:82907",
    "tg:interfaxonline:82908",
@@ -1188,27 +1185,25 @@
    "tg:interfaxonline:83094",
    "tg:interfaxonline:83095",
    "tg:interfaxonline:83096",
-   "tg:interfaxonline:83097"
+   "tg:interfaxonline:83097",
+   "tg:interfaxonline:83098",
+   "tg:interfaxonline:83099",
+   "tg:interfaxonline:83100"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797442371.2316144,
+   "ts": 1797463960.8381069,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797463960.8381069,
+   "ts": 1797478162.973407,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "52db16305a2af472",
-  "ddba35f11d6c11e2",
-  "dd0410ee7aa283d3",
-  "tg:interfaxonline:81402",
-  "59160c0bc0fcfe21",
   "32272136a1ef1eb3",
   "bf1fda4bf8898458",
   "2d448f7565b31567",
@@ -1703,7 +1698,12 @@
   "tg:markettwits:397507",
   "d52a160b177c9621",
   "24c4617123f4f48a",
-  "b975f13b6508833e"
+  "b975f13b6508833e",
+  "tg:banksta:107773",
+  "d316cfc77a6ee8a7",
+  "tg:banksta:107760",
+  "d75866ab76cdd27e",
+  "12d3691b6857a667"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1741,6 +1741,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797463988.0124202
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Евро падает не только к доллару, но и по отношению к иене.…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797478182.5461066
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Deutsche Bank: доллар скорректируется, но прогноз на 2027…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797478184.4921744
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Миллиардер Рэй Далио: США девальвируют доллар вместо того,…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797478186.4515321
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Google выплатит миллиард долларов для урегулирования…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797478188.3963299
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Канадский доллар упал до минимума с марта 2025 на фоне…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797478190.343258
   }
  ],
  "recent_news": [
