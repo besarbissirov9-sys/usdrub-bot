@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-18",
  "posted": [
-  "tg:rbc_news:160580",
-  "dc5235457fc30bf8",
-  "tg:banksta:105333",
-  "9f8f6414563f87c4",
-  "tg:banksta:105352",
   "tg:markettwits:393229",
   "5bcd4a239cd1d331",
   "7102a63cd422f26b",
@@ -501,13 +496,16 @@
   "4261a79f46a496df",
   "f04bdd0eba67dfc3",
   "tg:rbc_news:163049",
-  "a05348709b74b6ae"
+  "a05348709b74b6ae",
+  "tg:rbc_news:163060",
+  "b47349747b031de3",
+  "tg:banksta:107932",
+  "3c5bdb1a6914c053",
+  "b07d3baa043bf53b"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397495",
-   "tg:markettwits:397496",
    "tg:markettwits:397497",
    "tg:markettwits:397498",
    "tg:markettwits:397499",
@@ -605,7 +603,9 @@
    "tg:markettwits:397808",
    "tg:markettwits:397809",
    "tg:markettwits:397810",
-   "tg:markettwits:397811"
+   "tg:markettwits:397811",
+   "tg:markettwits:397812",
+   "tg:markettwits:397813"
   ],
   "russianmacro": [
    "tg:russianmacro:23752",
@@ -785,14 +785,6 @@
    "tg:xtxixty:7125"
   ],
   "banksta": [
-   "tg:banksta:107758",
-   "tg:banksta:107759",
-   "tg:banksta:107761",
-   "tg:banksta:107762",
-   "tg:banksta:107763",
-   "tg:banksta:107765",
-   "tg:banksta:107767",
-   "tg:banksta:107768",
    "tg:banksta:107769",
    "tg:banksta:107770",
    "tg:banksta:107772",
@@ -884,7 +876,15 @@
    "tg:banksta:107935",
    "tg:banksta:107936",
    "tg:banksta:107937",
-   "tg:banksta:107938"
+   "tg:banksta:107938",
+   "tg:banksta:107939",
+   "tg:banksta:107941",
+   "tg:banksta:107942",
+   "tg:banksta:107943",
+   "tg:banksta:107946",
+   "tg:banksta:107947",
+   "tg:banksta:107948",
+   "tg:banksta:107932"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84993",
@@ -989,7 +989,6 @@
    "tg:cbrstocks:85117"
   ],
   "rbc_news": [
-   "tg:rbc_news:162900",
    "tg:rbc_news:162901",
    "tg:rbc_news:162902",
    "tg:rbc_news:162903",
@@ -1088,14 +1087,10 @@
    "tg:rbc_news:163047",
    "tg:rbc_news:163048",
    "tg:rbc_news:163050",
-   "tg:rbc_news:163049"
+   "tg:rbc_news:163049",
+   "tg:rbc_news:163060"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83011",
-   "tg:interfaxonline:83012",
-   "tg:interfaxonline:83013",
-   "tg:interfaxonline:83014",
-   "tg:interfaxonline:83015",
    "tg:interfaxonline:83016",
    "tg:interfaxonline:83018",
    "tg:interfaxonline:83019",
@@ -1190,27 +1185,27 @@
    "tg:interfaxonline:83176",
    "tg:interfaxonline:83177",
    "tg:interfaxonline:83180",
-   "tg:interfaxonline:83181"
+   "tg:interfaxonline:83181",
+   "tg:interfaxonline:83182",
+   "tg:interfaxonline:83183",
+   "tg:interfaxonline:83184",
+   "tg:interfaxonline:83185",
+   "tg:interfaxonline:83187"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797610246.4170134,
+   "ts": 1797625994.8901973,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797625994.8901973,
+   "ts": 1797637922.2944877,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "b6789e52b6850aaa",
-  "tg:markettwits:393204",
-  "tg:rbc_news:160580",
-  "dc5235457fc30bf8",
-  "tg:banksta:105333",
   "9f8f6414563f87c4",
   "tg:banksta:105352",
   "tg:markettwits:393229",
@@ -1705,184 +1700,49 @@
   "4261a79f46a496df",
   "f04bdd0eba67dfc3",
   "tg:rbc_news:163049",
-  "a05348709b74b6ae"
+  "a05348709b74b6ae",
+  "tg:rbc_news:163060",
+  "b47349747b031de3",
+  "tg:banksta:107932",
+  "3c5bdb1a6914c053",
+  "b07d3baa043bf53b"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-18",
-   "headline": "В \"СберНПФ\" рассказали, как получить более 100 тысяч…",
+   "date": "2026-12-19",
+   "headline": "Британская писательница Джоан Роулинг, автор книг о Гарри…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797551830.89314
+   "ts": 1797637961.9058208
   },
   {
-   "date": "2026-12-18",
-   "headline": "Дания заказала у Норвегии дальнобойные ракеты JSM за 238…",
+   "date": "2026-12-19",
+   "headline": "Цены на газ в Европе стабилизировались на уровне 773,7…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797551832.9048824
+   "ts": 1797637963.9422913
   },
   {
-   "date": "2026-12-18",
-   "headline": "Raytheon получила контракт на 1,9 миллиарда долларов на…",
+   "date": "2026-12-19",
+   "headline": "Доля юаня в мировой торговле выросла в 3 раза с 2022 года…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797551834.8916934
+   "ts": 1797637965.975942
   },
   {
-   "date": "2026-12-18",
-   "headline": "Росавиации выделили 1,3 миллиарда рублей на возмещение…",
+   "date": "2026-12-19",
+   "headline": "Nike готовится потерять четыре миллиарда долларов выручки,…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797551836.9145148
+   "ts": 1797637967.9961576
   },
   {
-   "date": "2026-12-18",
-   "headline": "Двух борцов с коррупцией задержали в Белгороде за взятку в…",
+   "date": "2026-12-19",
+   "headline": "МТС проведёт заседание СД 23 декабря: в повестке—…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797551838.9553077
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Калининградской области будут ежегодно выделять еще 5,7…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797565433.040352
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Объем экспорта оружия и военной техники России превысил…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797565435.08962
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Micron вложит 25 миллиардов долларов в завод по упаковке…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797565437.1380544
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Совет директоров ТМК установил цену выкупа акций на уровне…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797565439.182996
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "💵💶Официальные курсы ЦБ РФ с 18 декабря - 83,2852 руб./$1 и…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797565441.1881204
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Росреестр назвал, когда капитализация России превысит…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797588313.2184727
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "В фондах денежного рынка накопилось почти 2,5 трлн рублей.…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797588315.2703807
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "ВВП Белоруссии по итогам 2026 года составит около 111…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797588317.3644843
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "МТС Web Services запустила MWS AI Radar – программу…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797588319.4285066
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "#VTBR В 2029 году чистая прибыль ВТБ может достигнуть 1…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797588321.4586391
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "💲ЦБ оставил официальный курс доллара выше ₽83 Официальный…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797610287.2756631
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "ЦБ объявил официальный курс валют с субботы",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797610289.3110628
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "ЦБ повысил официальный курс доллара на 19 декабря до…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797610291.3707645
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "🇷🇺#fx #россия ЦБ установил официальные курсы валют на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797610293.4369626
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Доллар держится у 21-месячного максимума перед заседаниями…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797610295.6350772
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Рубль находит поддержку у ЦБ в конце года",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797626012.3197362
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "\"Медвежий\" сценарий: жесткий сигнал ЦБ развел рубль и…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797626014.3989503
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Парадоксальный рубль: жесткий сигнал ЦБ не укрепил…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797626016.2450414
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Главные новости к вечеру 18 декабря. Кратко: ▪️Банк России…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797626018.102025
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "ДКП рискует сменить вектор монотонности. Заявление Банка…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797626019.9646697
+   "ts": 1797637970.027261
   }
  ],
  "recent_news": [
