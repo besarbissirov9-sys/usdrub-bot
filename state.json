@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-17",
  "posted": [
-  "bc5ae7404774ec42",
-  "108d944f500f11e4",
-  "tg:banksta:105238",
-  "a062beac77268995",
-  "tg:banksta:105260",
   "05e74eeff4fab3f5",
   "37e5f3d749e83825",
   "a927f7343947501d",
@@ -501,7 +496,12 @@
   "6b6029a12085365e",
   "87e9a70f7afad515",
   "246af03481e2db5e",
-  "da0aa52fbf7c42b7"
+  "da0aa52fbf7c42b7",
+  "8278ca6bf5046314",
+  "837f84f456f1b05b",
+  "4271fc8ec72c04e4",
+  "f4eda569d721c159",
+  "tg:interfaxonline:83116"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -783,8 +783,6 @@
    "tg:xtxixty:7115"
   ],
   "banksta": [
-   "tg:banksta:107642",
-   "tg:banksta:107643",
    "tg:banksta:107644",
    "tg:banksta:107645",
    "tg:banksta:107647",
@@ -882,7 +880,9 @@
    "tg:banksta:107847",
    "tg:banksta:107848",
    "tg:banksta:107850",
-   "tg:banksta:107851"
+   "tg:banksta:107851",
+   "tg:banksta:107852",
+   "tg:banksta:107853"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84934",
@@ -1089,9 +1089,6 @@
    "tg:rbc_news:162969"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:82932",
-   "tg:interfaxonline:82933",
-   "tg:interfaxonline:82934",
    "tg:interfaxonline:82935",
    "tg:interfaxonline:82968",
    "tg:interfaxonline:82969",
@@ -1188,27 +1185,25 @@
    "tg:interfaxonline:83128",
    "tg:interfaxonline:83129",
    "tg:interfaxonline:83130",
-   "tg:interfaxonline:83131"
+   "tg:interfaxonline:83131",
+   "tg:interfaxonline:83133",
+   "tg:interfaxonline:83134",
+   "tg:interfaxonline:83116"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797540569.565693,
+   "ts": 1797551804.7455223,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797551804.7455223,
+   "ts": 1797565403.2069142,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "db47a1be532dae2a",
-  "bc5ae7404774ec42",
-  "108d944f500f11e4",
-  "tg:banksta:105238",
-  "a062beac77268995",
   "tg:banksta:105260",
   "05e74eeff4fab3f5",
   "37e5f3d749e83825",
@@ -1703,7 +1698,12 @@
   "6b6029a12085365e",
   "87e9a70f7afad515",
   "246af03481e2db5e",
-  "da0aa52fbf7c42b7"
+  "da0aa52fbf7c42b7",
+  "8278ca6bf5046314",
+  "837f84f456f1b05b",
+  "4271fc8ec72c04e4",
+  "f4eda569d721c159",
+  "tg:interfaxonline:83116"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1741,6 +1741,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797551838.9553077
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Калининградской области будут ежегодно выделять еще 5,7…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797565433.040352
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Объем экспорта оружия и военной техники России превысил…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797565435.08962
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Micron вложит 25 миллиардов долларов в завод по упаковке…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797565437.1380544
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Совет директоров ТМК установил цену выкупа акций на уровне…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797565439.182996
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "💵💶Официальные курсы ЦБ РФ с 18 декабря - 83,2852 руб./$1 и…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797565441.1881204
   }
  ],
  "recent_news": [
