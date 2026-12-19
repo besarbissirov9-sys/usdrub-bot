@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-19",
  "posted": [
-  "2fe2eb886e77c6dd",
-  "587e5798e8a67638",
-  "c0b90a1f7598e486",
-  "tg:banksta:105437",
-  "1d54cd8b0e1a812d",
   "3498fdee1dce80ca",
   "f71a6826a464acb5",
   "13b67566b3885abc",
@@ -501,12 +496,16 @@
   "tg:banksta:107982",
   "78fdf7d3b8f26074",
   "b79651e6f7060c98",
-  "844bf17e49d03e9d"
+  "844bf17e49d03e9d",
+  "tg:banksta:107993",
+  "6bc7aa143c62cdd0",
+  "bca410d9fdaeeb00",
+  "092c145506e69334",
+  "6ab60a1a1239e245"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397562",
    "tg:markettwits:397563",
    "tg:markettwits:397564",
    "tg:markettwits:397565",
@@ -605,7 +604,8 @@
    "tg:markettwits:397827",
    "tg:markettwits:397828",
    "tg:markettwits:397829",
-   "tg:markettwits:397830"
+   "tg:markettwits:397830",
+   "tg:markettwits:397831"
   ],
   "russianmacro": [
    "tg:russianmacro:23759",
@@ -786,12 +786,6 @@
    "tg:xtxixty:7121"
   ],
   "banksta": [
-   "tg:banksta:107822",
-   "tg:banksta:107823",
-   "tg:banksta:107824",
-   "tg:banksta:107825",
-   "tg:banksta:107826",
-   "tg:banksta:107827",
    "tg:banksta:107828",
    "tg:banksta:107830",
    "tg:banksta:107831",
@@ -885,7 +879,13 @@
    "tg:banksta:107987",
    "tg:banksta:107989",
    "tg:banksta:107988",
-   "tg:banksta:107982"
+   "tg:banksta:107982",
+   "tg:banksta:107990",
+   "tg:banksta:107991",
+   "tg:banksta:107992",
+   "tg:banksta:107994",
+   "tg:banksta:107995",
+   "tg:banksta:107993"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84993",
@@ -990,7 +990,6 @@
    "tg:cbrstocks:85117"
   ],
   "rbc_news": [
-   "tg:rbc_news:162955",
    "tg:rbc_news:162956",
    "tg:rbc_news:162957",
    "tg:rbc_news:162958",
@@ -1089,12 +1088,10 @@
    "tg:rbc_news:163100",
    "tg:rbc_news:163101",
    "tg:rbc_news:163102",
-   "tg:rbc_news:163103"
+   "tg:rbc_news:163103",
+   "tg:rbc_news:163105"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83085",
-   "tg:interfaxonline:83086",
-   "tg:interfaxonline:83087",
    "tg:interfaxonline:83088",
    "tg:interfaxonline:83092",
    "tg:interfaxonline:83093",
@@ -1191,27 +1188,25 @@
    "tg:interfaxonline:83216",
    "tg:interfaxonline:83217",
    "tg:interfaxonline:83218",
-   "tg:interfaxonline:83219"
+   "tg:interfaxonline:83219",
+   "tg:interfaxonline:83220",
+   "tg:interfaxonline:83221",
+   "tg:interfaxonline:83222"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797692544.9045467,
+   "ts": 1797707052.889072,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797707052.889072,
+   "ts": 1797717667.7457726,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "7eaf9055af42e4dd",
-  "9a1d30da578dae92",
-  "2fe2eb886e77c6dd",
-  "587e5798e8a67638",
-  "c0b90a1f7598e486",
   "tg:banksta:105437",
   "1d54cd8b0e1a812d",
   "3498fdee1dce80ca",
@@ -1706,184 +1701,49 @@
   "tg:banksta:107982",
   "78fdf7d3b8f26074",
   "b79651e6f7060c98",
-  "844bf17e49d03e9d"
+  "844bf17e49d03e9d",
+  "tg:banksta:107993",
+  "6bc7aa143c62cdd0",
+  "bca410d9fdaeeb00",
+  "092c145506e69334",
+  "6ab60a1a1239e245"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-19",
-   "headline": "Британская писательница Джоан Роулинг, автор книг о Гарри…",
+   "date": "2026-12-20",
+   "headline": "Куда было выгоднее вложить 10 тыс. рублей в 2000 году:…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797637961.9058208
+   "ts": 1797717684.6375918
   },
   {
-   "date": "2026-12-19",
-   "headline": "Цены на газ в Европе стабилизировались на уровне 773,7…",
+   "date": "2026-12-20",
+   "headline": "Герасимов оценил оборонный бюджет НАТО более чем в 1,8…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797637963.9422913
+   "ts": 1797717686.4652631
   },
   {
-   "date": "2026-12-19",
-   "headline": "Доля юаня в мировой торговле выросла в 3 раза с 2022 года…",
+   "date": "2026-12-20",
+   "headline": "\"Фикс Прайс\" выплатит дивиденды в размере 0,1 рубля на акцию",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797637965.975942
+   "ts": 1797717688.3000345
   },
   {
-   "date": "2026-12-19",
-   "headline": "Nike готовится потерять четыре миллиарда долларов выручки,…",
+   "date": "2026-12-20",
+   "headline": "Силуанов: обеление экономики принесет федеральному бюджету…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797637967.9961576
+   "ts": 1797717690.1463149
   },
   {
-   "date": "2026-12-19",
-   "headline": "МТС проведёт заседание СД 23 декабря: в повестке—…",
+   "date": "2026-12-20",
+   "headline": "Набиуллина: Граждане РФ заинтересованы в крепком рубле.…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797637970.027261
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Юань завершил неделю ростом до 12,40 рубля",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797650061.5979855
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Курс юаня к рублю на Мосбирже колеблется в легком минусе",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797650063.414839
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Бразилия закупит у Saab еще 16 истребителей стоимостью…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797650065.236716
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Товарооборот между Россией и Таиландом может превысить два…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797650067.0605328
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Официальный курс доллара завершил неделю на уровне 83 рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797650068.8839061
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Штраф за неявку в налоговую в 2027 году вырастет в 14 раз:…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797671869.1022036
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Онлайн-школу обязали выплатить почти 100 000 рублей за…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797671870.971177
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Хинштейн заявил, что кабмин выделит еще 3 млрд руб. на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797671872.8094637
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Россия заняла пятое место в мире по числу долларовых…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797671874.6541536
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Россия вошла в пятерку лидеров по количеству долларовых…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797671876.4837737
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Правительство направит почти 1,5 млрд рублей на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797692569.378321
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Россия вошла в топ-5 стран по числу долларовых…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797692571.2258458
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Администрация Трампа выделила почти 7 млрд долларов на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797692573.1331096
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Силуанов ожидает поступлений благодаря СПОТ от торговли с…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797692575.190897
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Финпомощь Запада Украине превысила 600 миллиардов…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797692579.6167822
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Гид Николай Шишков из Красноярска, ранее бросивший 15…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797707081.3938143
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Владелица онлайн-школы заменила преподавателей на ChatGPT…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797707083.5499637
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Официальные курсы валют на 19 декабря: ¥ — ₽12,3702, $ —…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797707085.5423396
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Набиуллина объяснила, какой фактор важен для долгосрочной…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797707088.6814992
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Набиуллина рассказала, какой курс рубля считает комфортным…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797707090.7081409
+   "ts": 1797717692.0009885
   }
  ],
  "recent_news": [
