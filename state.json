@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-20",
  "posted": [
-  "tg:markettwits:393441",
-  "8b62210a6363c4ba",
-  "tg:banksta:105482",
-  "11e17b58ae94e711",
-  "2a6aee3ca6d8e4ba",
   "tg:markettwits:393449",
   "tg:rbc_news:160729",
   "tg:markettwits:393445",
@@ -501,14 +496,16 @@
   "tg:rbc_news:163139",
   "tg:rbc_news:163135",
   "13ca31acbd2fadb8",
-  "f59b26eda2a55d13"
+  "f59b26eda2a55d13",
+  "7f5cd7340c8bd89a",
+  "8ae1c78c19b00982",
+  "c9ce7ffdcc54253a",
+  "tg:rbc_news:163131",
+  "tg:banksta:108032"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397650",
-   "tg:markettwits:397651",
-   "tg:markettwits:397652",
    "tg:markettwits:397653",
    "tg:markettwits:397654",
    "tg:markettwits:397655",
@@ -605,7 +602,10 @@
    "tg:markettwits:397850",
    "tg:markettwits:397851",
    "tg:markettwits:397852",
-   "tg:markettwits:397853"
+   "tg:markettwits:397853",
+   "tg:markettwits:397854",
+   "tg:markettwits:397855",
+   "tg:markettwits:397856"
   ],
   "russianmacro": [
    "tg:russianmacro:23767",
@@ -790,11 +790,6 @@
    "tg:xtxixty:7126"
   ],
   "banksta": [
-   "tg:banksta:107874",
-   "tg:banksta:107875",
-   "tg:banksta:107876",
-   "tg:banksta:107878",
-   "tg:banksta:107879",
    "tg:banksta:107877",
    "tg:banksta:107894",
    "tg:banksta:107895",
@@ -889,7 +884,12 @@
    "tg:banksta:108031",
    "tg:banksta:108033",
    "tg:banksta:108034",
-   "tg:banksta:108036"
+   "tg:banksta:108036",
+   "tg:banksta:108037",
+   "tg:banksta:108038",
+   "tg:banksta:108039",
+   "tg:banksta:108040",
+   "tg:banksta:108032"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84998",
@@ -994,9 +994,6 @@
    "tg:cbrstocks:85118"
   ],
   "rbc_news": [
-   "tg:rbc_news:163023",
-   "tg:rbc_news:163024",
-   "tg:rbc_news:163025",
    "tg:rbc_news:163026",
    "tg:rbc_news:163027",
    "tg:rbc_news:163028",
@@ -1093,12 +1090,12 @@
    "tg:rbc_news:163137",
    "tg:rbc_news:163138",
    "tg:rbc_news:163139",
-   "tg:rbc_news:163135"
+   "tg:rbc_news:163135",
+   "tg:rbc_news:163140",
+   "tg:rbc_news:163141",
+   "tg:rbc_news:163131"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83129",
-   "tg:interfaxonline:83130",
-   "tg:interfaxonline:83131",
    "tg:interfaxonline:83133",
    "tg:interfaxonline:83134",
    "tg:interfaxonline:83116",
@@ -1195,27 +1192,25 @@
    "tg:interfaxonline:83249",
    "tg:interfaxonline:83250",
    "tg:interfaxonline:83251",
-   "tg:interfaxonline:83252"
+   "tg:interfaxonline:83252",
+   "tg:interfaxonline:83253",
+   "tg:interfaxonline:83254",
+   "tg:interfaxonline:83255"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797783047.7018278,
+   "ts": 1797797231.1008203,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797797231.1008203,
+   "ts": 1797809188.5411823,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:banksta:105478",
-  "abaa5343ad951d4d",
-  "tg:markettwits:393441",
-  "8b62210a6363c4ba",
-  "tg:banksta:105482",
   "11e17b58ae94e711",
   "2a6aee3ca6d8e4ba",
   "tg:markettwits:393449",
@@ -1710,219 +1705,49 @@
   "tg:rbc_news:163139",
   "tg:rbc_news:163135",
   "13ca31acbd2fadb8",
-  "f59b26eda2a55d13"
+  "f59b26eda2a55d13",
+  "7f5cd7340c8bd89a",
+  "8ae1c78c19b00982",
+  "c9ce7ffdcc54253a",
+  "tg:rbc_news:163131",
+  "tg:banksta:108032"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-20",
-   "headline": "Куда было выгоднее вложить 10 тыс. рублей в 2000 году:…",
+   "date": "2026-12-21",
+   "headline": "X5 после отсечки. Почему меня не убедил рост денежного…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797717684.6375918
+   "ts": 1797809205.0489573
   },
   {
-   "date": "2026-12-20",
-   "headline": "Герасимов оценил оборонный бюджет НАТО более чем в 1,8…",
+   "date": "2026-12-21",
+   "headline": "Я накопила три зарплаты. На сколько месяцев мне хватит…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797717686.4652631
+   "ts": 1797809206.942117
   },
   {
-   "date": "2026-12-20",
-   "headline": "\"Фикс Прайс\" выплатит дивиденды в размере 0,1 рубля на акцию",
+   "date": "2026-12-21",
+   "headline": "📉Котайджест🐾 ОФЗ становится больше, а ставки выше. Уже…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797717688.3000345
+   "ts": 1797809208.8295944
   },
   {
-   "date": "2026-12-20",
-   "headline": "Силуанов: обеление экономики принесет федеральному бюджету…",
+   "date": "2026-12-21",
+   "headline": "❗️ Евросоюз принял 22-й пакет санкций против России,…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797717690.1463149
+   "ts": 1797809210.730816
   },
   {
-   "date": "2026-12-20",
-   "headline": "Набиуллина: Граждане РФ заинтересованы в крепком рубле.…",
+   "date": "2026-12-21",
+   "headline": "Россияне больше не смогут платить за ChatGPT, iCloud и…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797717692.0009885
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Россия вошла в пятерку лидеров по количеству долларовых…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797727819.63287
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Силуанов: Около 3 трлн рублей поступит в федеральный…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797727821.655354
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Набиуллина: Инвестиции в стране в рублях продолжают расти,…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797727823.6736534
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "ВТБ ждет чистую прибыль в размере 1 трлн рублей в 2029 году",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797727825.700253
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Новая стратегия ВТБ предусматривает рост прибыли в 2029…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797727827.7314453
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Основатель «Юга Руси» Кислов перевел за рубеж более 86…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797745432.443598
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Почти половина россиян хотят уложиться в 5000 рублей на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797745434.254361
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "🚀 Ралли Санта-Клауса стартует, новый старый ключ, ОФЗ дают…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797745436.0703921
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Мой инвестиционный портфель (120 месяцев инвестирования)",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797745437.8798568
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Главные новости к вечеру 19 декабря. Кратко: ▪️Трамп…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797745439.7484062
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Украина стала одним из мировых центров для европейских…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797765194.988619
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "🎄🗓#календарь КЛЮЧЕВЫЕ СОБЫТИЯ ЭТОЙ НЕДЕЛИ: понедельник 21…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797765196.8327427
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "🍾Кристалл треснул. Очередной дефолт на рынке облигаций",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797765198.6622822
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "🇷🇺#IMOEX IMOEX на выходных отдыхает от BNY Меллонов,…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797765200.494502
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Сорос, дай денег!",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797765202.4036202
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Россия наращивает импорт бензина. Почему это важно для…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797783068.6049757
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Бишкек принял меры к компаниям из 22-го пакета санкций ЕС…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797783070.4289227
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Российским гандболисткам оставили шанс попасть на ЧЕ после…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797783072.280739
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "О чем пишет иностранная пресса. Обзор РБК: ▪️Во Франции…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797783074.158189
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Президент Ирана сообщил о работе над альтернативными…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797783076.1694312
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "💵 Рубль сохраняет спокойствие. Надолго ли?",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797797251.5336154
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Главные новости к вечеру 20 декабря. Кратко: ▪️Минобороны…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797797253.7025015
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Bloomberg составил перечень из 17 событий, которые могут…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797797255.7325962
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Киргизия приостановит лицензию криптоброкера из…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797797257.821093
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Военная операция на Украине. Онлайн",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797797260.56984
+   "ts": 1797809212.6278741
   }
  ],
  "recent_news": [
