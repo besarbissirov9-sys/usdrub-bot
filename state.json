@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-19",
  "posted": [
-  "64f5e1358031c16d",
-  "bd570156d0df528c",
-  "0ee2eec97e47c0dc",
-  "5685ecdae47baa78",
-  "200d3da3a76cdb8c",
   "d5422c1ebc4c95da",
   "b4d4bf6596fe71e3",
   "eb414cfb2a825b43",
@@ -501,7 +496,12 @@
   "5f5ac82940de32f2",
   "72183a0a3c6679ef",
   "b9ec71b7a00cebd8",
-  "003c3211f3f999a9"
+  "003c3211f3f999a9",
+  "b81299fce3698213",
+  "fa0f59723d544c96",
+  "e57c0c81728c7971",
+  "589e9acc245d812c",
+  "tg:rbc_news:163106"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -786,9 +786,6 @@
    "tg:xtxixty:7121"
   ],
   "banksta": [
-   "tg:banksta:107833",
-   "tg:banksta:107834",
-   "tg:banksta:107835",
    "tg:banksta:107836",
    "tg:banksta:107837",
    "tg:banksta:107838",
@@ -885,7 +882,10 @@
    "tg:banksta:107993",
    "tg:banksta:107996",
    "tg:banksta:107997",
-   "tg:banksta:107998"
+   "tg:banksta:107998",
+   "tg:banksta:108000",
+   "tg:banksta:108005",
+   "tg:banksta:108006"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84993",
@@ -990,9 +990,6 @@
    "tg:cbrstocks:85117"
   ],
   "rbc_news": [
-   "tg:rbc_news:162956",
-   "tg:rbc_news:162957",
-   "tg:rbc_news:162958",
    "tg:rbc_news:162959",
    "tg:rbc_news:162960",
    "tg:rbc_news:162961",
@@ -1089,12 +1086,12 @@
    "tg:rbc_news:163101",
    "tg:rbc_news:163102",
    "tg:rbc_news:163103",
-   "tg:rbc_news:163105"
+   "tg:rbc_news:163105",
+   "tg:rbc_news:163107",
+   "tg:rbc_news:163108",
+   "tg:rbc_news:163106"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83092",
-   "tg:interfaxonline:83093",
-   "tg:interfaxonline:83094",
    "tg:interfaxonline:83095",
    "tg:interfaxonline:83096",
    "tg:interfaxonline:83097",
@@ -1191,32 +1188,25 @@
    "tg:interfaxonline:83220",
    "tg:interfaxonline:83221",
    "tg:interfaxonline:83222",
-   "tg:interfaxonline:83223"
+   "tg:interfaxonline:83223",
+   "tg:interfaxonline:83224",
+   "tg:interfaxonline:83225",
+   "tg:interfaxonline:83226"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797707052.889072,
-   "usd": null,
-   "cny": null
-  },
-  {
-   "ts": 1797717667.7457726,
-   "usd": null,
-   "cny": null
-  },
-  {
    "ts": 1797727780.2770085,
+   "usd": null,
+   "cny": null
+  },
+  {
+   "ts": 1797745418.3872428,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "7745b5405e79ccc8",
-  "tg:banksta:105443",
-  "64f5e1358031c16d",
-  "bd570156d0df528c",
-  "0ee2eec97e47c0dc",
   "5685ecdae47baa78",
   "200d3da3a76cdb8c",
   "d5422c1ebc4c95da",
@@ -1711,7 +1701,12 @@
   "5f5ac82940de32f2",
   "72183a0a3c6679ef",
   "b9ec71b7a00cebd8",
-  "003c3211f3f999a9"
+  "003c3211f3f999a9",
+  "b81299fce3698213",
+  "fa0f59723d544c96",
+  "e57c0c81728c7971",
+  "589e9acc245d812c",
+  "tg:rbc_news:163106"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1784,6 +1779,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797727827.7314453
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Основатель «Юга Руси» Кислов перевел за рубеж более 86…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797745432.443598
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Почти половина россиян хотят уложиться в 5000 рублей на…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797745434.254361
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "🚀 Ралли Санта-Клауса стартует, новый старый ключ, ОФЗ дают…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797745436.0703921
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Мой инвестиционный портфель (120 месяцев инвестирования)",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797745437.8798568
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Главные новости к вечеру 19 декабря. Кратко: ▪️Трамп…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797745439.7484062
   }
  ],
  "recent_news": [
