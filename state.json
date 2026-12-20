@@ -1,12 +1,7 @@
 {
  "last_rate": 80.81,
- "summary_date": "2026-12-19",
+ "summary_date": "2026-12-20",
  "posted": [
-  "d5422c1ebc4c95da",
-  "b4d4bf6596fe71e3",
-  "eb414cfb2a825b43",
-  "82d8c8173ca77217",
-  "1293367555aaeff3",
   "078d21abd5caa04d",
   "tg:rbc_news:160696",
   "a6903a02ce56bf11",
@@ -501,20 +496,16 @@
   "fa0f59723d544c96",
   "e57c0c81728c7971",
   "589e9acc245d812c",
-  "tg:rbc_news:163106"
+  "tg:rbc_news:163106",
+  "tg:banksta:108018",
+  "tg:markettwits:397840",
+  "4cd802fff3242ceb",
+  "tg:markettwits:397837",
+  "32599a28bd013846"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397563",
-   "tg:markettwits:397564",
-   "tg:markettwits:397565",
-   "tg:markettwits:397566",
-   "tg:markettwits:397567",
-   "tg:markettwits:397568",
-   "tg:markettwits:397570",
-   "tg:markettwits:397571",
-   "tg:markettwits:397572",
    "tg:markettwits:397637",
    "tg:markettwits:397638",
    "tg:markettwits:397639",
@@ -605,11 +596,18 @@
    "tg:markettwits:397828",
    "tg:markettwits:397829",
    "tg:markettwits:397830",
-   "tg:markettwits:397831"
+   "tg:markettwits:397831",
+   "tg:markettwits:397833",
+   "tg:markettwits:397834",
+   "tg:markettwits:397835",
+   "tg:markettwits:397836",
+   "tg:markettwits:397838",
+   "tg:markettwits:397839",
+   "tg:markettwits:397842",
+   "tg:markettwits:397840",
+   "tg:markettwits:397837"
   ],
   "russianmacro": [
-   "tg:russianmacro:23759",
-   "tg:russianmacro:23766",
    "tg:russianmacro:23767",
    "tg:russianmacro:23760",
    "tg:russianmacro:23765",
@@ -707,7 +705,9 @@
    "tg:russianmacro:23892",
    "tg:russianmacro:23898",
    "tg:russianmacro:23905",
-   "tg:russianmacro:23900"
+   "tg:russianmacro:23900",
+   "tg:russianmacro:23903",
+   "tg:russianmacro:23904"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -783,18 +783,11 @@
    "tg:xtxixty:7115",
    "tg:xtxixty:7106",
    "tg:xtxixty:7125",
-   "tg:xtxixty:7121"
+   "tg:xtxixty:7121",
+   "tg:xtxixty:7122",
+   "tg:xtxixty:7123"
   ],
   "banksta": [
-   "tg:banksta:107836",
-   "tg:banksta:107837",
-   "tg:banksta:107838",
-   "tg:banksta:107839",
-   "tg:banksta:107840",
-   "tg:banksta:107846",
-   "tg:banksta:107847",
-   "tg:banksta:107848",
-   "tg:banksta:107850",
    "tg:banksta:107851",
    "tg:banksta:107852",
    "tg:banksta:107853",
@@ -885,7 +878,16 @@
    "tg:banksta:107998",
    "tg:banksta:108000",
    "tg:banksta:108005",
-   "tg:banksta:108006"
+   "tg:banksta:108006",
+   "tg:banksta:108007",
+   "tg:banksta:108008",
+   "tg:banksta:108009",
+   "tg:banksta:108010",
+   "tg:banksta:108011",
+   "tg:banksta:108012",
+   "tg:banksta:108014",
+   "tg:banksta:108017",
+   "tg:banksta:108018"
   ],
   "cbrstocks": [
    "tg:cbrstocks:84993",
@@ -990,16 +992,6 @@
    "tg:cbrstocks:85117"
   ],
   "rbc_news": [
-   "tg:rbc_news:162959",
-   "tg:rbc_news:162960",
-   "tg:rbc_news:162961",
-   "tg:rbc_news:162962",
-   "tg:rbc_news:162963",
-   "tg:rbc_news:162964",
-   "tg:rbc_news:162965",
-   "tg:rbc_news:162968",
-   "tg:rbc_news:162969",
-   "tg:rbc_news:162979",
    "tg:rbc_news:162980",
    "tg:rbc_news:162981",
    "tg:rbc_news:162982",
@@ -1089,21 +1081,19 @@
    "tg:rbc_news:163105",
    "tg:rbc_news:163107",
    "tg:rbc_news:163108",
-   "tg:rbc_news:163106"
+   "tg:rbc_news:163106",
+   "tg:rbc_news:163109",
+   "tg:rbc_news:163110",
+   "tg:rbc_news:163112",
+   "tg:rbc_news:163113",
+   "tg:rbc_news:163114",
+   "tg:rbc_news:163115",
+   "tg:rbc_news:163116",
+   "tg:rbc_news:163117",
+   "tg:rbc_news:163118",
+   "tg:rbc_news:163119"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83095",
-   "tg:interfaxonline:83096",
-   "tg:interfaxonline:83097",
-   "tg:interfaxonline:83098",
-   "tg:interfaxonline:83099",
-   "tg:interfaxonline:83100",
-   "tg:interfaxonline:83101",
-   "tg:interfaxonline:83102",
-   "tg:interfaxonline:83103",
-   "tg:interfaxonline:83104",
-   "tg:interfaxonline:83105",
-   "tg:interfaxonline:83106",
    "tg:interfaxonline:83107",
    "tg:interfaxonline:83108",
    "tg:interfaxonline:83109",
@@ -1191,27 +1181,34 @@
    "tg:interfaxonline:83223",
    "tg:interfaxonline:83224",
    "tg:interfaxonline:83225",
-   "tg:interfaxonline:83226"
+   "tg:interfaxonline:83226",
+   "tg:interfaxonline:83227",
+   "tg:interfaxonline:83228",
+   "tg:interfaxonline:83229",
+   "tg:interfaxonline:83230",
+   "tg:interfaxonline:83231",
+   "tg:interfaxonline:83232",
+   "tg:interfaxonline:83233",
+   "tg:interfaxonline:83234",
+   "tg:interfaxonline:83235",
+   "tg:interfaxonline:83236",
+   "tg:interfaxonline:83237",
+   "tg:interfaxonline:83238"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797727780.2770085,
+   "ts": 1797745418.3872428,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797745418.3872428,
+   "ts": 1797765174.654841,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "5685ecdae47baa78",
-  "200d3da3a76cdb8c",
-  "d5422c1ebc4c95da",
-  "b4d4bf6596fe71e3",
-  "eb414cfb2a825b43",
   "82d8c8173ca77217",
   "1293367555aaeff3",
   "078d21abd5caa04d",
@@ -1706,7 +1703,12 @@
   "fa0f59723d544c96",
   "e57c0c81728c7971",
   "589e9acc245d812c",
-  "tg:rbc_news:163106"
+  "tg:rbc_news:163106",
+  "tg:banksta:108018",
+  "tg:markettwits:397840",
+  "4cd802fff3242ceb",
+  "tg:markettwits:397837",
+  "32599a28bd013846"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1814,14 +1816,44 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1797745439.7484062
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Украина стала одним из мировых центров для европейских…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797765194.988619
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "🎄🗓#календарь КЛЮЧЕВЫЕ СОБЫТИЯ ЭТОЙ НЕДЕЛИ: понедельник 21…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797765196.8327427
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "🍾Кристалл треснул. Очередной дефолт на рынке облигаций",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797765198.6622822
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "🇷🇺#IMOEX IMOEX на выходных отдыхает от BNY Меллонов,…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797765200.494502
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Сорос, дай денег!",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1797765202.4036202
   }
  ],
  "recent_news": [
-  {
-   "title": "Стратегия на 2027 год. Рынок облигаций",
-   "text": "Стратегия на 2027 год. Рынок облигаций Игорь Галактионов Инвестиционная Стратегия на 2027 год предлагает ориентиры для управления портфелем. Аналитики Альфа-Инвестиций оценили перспективы ключевых рынков и сделали прогнозы для российской экономики, отдельных отраслей и популярных инструментов. В… Игорь Галактионов Инвестиционная Стратегия на 2027 год предлагает ориентиры для управления портфелем. Аналитики Альфа-Инвестиций оценили перспективы ключевых рынков и сделали прогнозы для российской экономики, отдельных отраслей и популярных инструментов. В этом материале — наш взгляд на рынок…",
-   "ts": 1797525977.5038939
-  },
   {
    "title": "БАНК АНГЛИИ: ВНЕЗАПНЫЙ ХОЛД С ПЕРЕВЕСОМ В ОДИН ГОЛОС! Банк Англии, вопреки ожиданиям, сохранил ключевую ставку на уровне в 4.0% годовых.",
    "text": "БАНК АНГЛИИ: ВНЕЗАПНЫЙ ХОЛД С ПЕРЕВЕСОМ В ОДИН ГОЛОС! Банк Англии, вопреки ожиданиям, сохранил ключевую ставку на уровне в 4.0% годовых. БАНК АНГЛИИ: ВНЕЗАПНЫЙ ХОЛД С ПЕРЕВЕСОМ В ОДИН ГОЛОС! Банк Англии, вопреки ожиданиям, сохранил ключевую ставку на уровне в 4.0% годовых. Решение было “на тоненького”: 5-4 в пользу hold, в прошлый раз решение о хайке было единогласным: 9-0 Инфляция… БАНК АНГЛИИ: ВНЕЗАПНЫЙ ХОЛД С ПЕРЕВЕСОМ В ОДИН ГОЛОС! Банк Англии, вопреки ожиданиям, сохранил ключевую ставку на уровне в 4.0% годовых. Решение было “на тоненького”: 5-4 в пользу hold, в прошлый раз решение о…",
@@ -2016,6 +2048,11 @@
    "title": "Про с ралли",
    "text": "Про с ралли С десяток лет назад многие эксперты предрекали надвигающийся мировой экономический кризис, сродни апокалипсису. Тогда никто не мог конкретно описать его черты. Говорили только, что черты эти будут ужасны: войны, обнищание, вынужденная миграция. И чего-то типа… С десяток лет назад многие эксперты предрекали надвигающийся мировой экономический кризис, сродни апокалипсису. Тогда никто не мог конкретно описать его черты. Говорили только, что черты эти будут ужасны: войны, обнищание, вынужденная миграция. И чего-то типа Ноева ковчега не будет — не спасётся никто. Все станут сильно…",
    "ts": 1797707090.7092502
+  },
+  {
+   "title": "Дождались кучи дивидендов, жесть от ЦБ обвалила рынки, ОФЗ дают супердоходность, рост инфляции и другие события рынков за неделю + инфографика",
+   "text": "Дождались кучи дивидендов, жесть от ЦБ обвалила рынки, ОФЗ дают супердоходность, рост инфляции и другие события рынков за неделю + инфографика Привет, инвесторы и эксперты по жесткой ДКП! Да уж, неделька выдалась тяжелой для рынков, хорошо упали на риторике ЦБ, продаже акций РФ американцами и отсутствием позитива на саммите двадцатки. Инфляция жестит, ЦБ нагнетает. Из хорошего только то, что пришла… Привет, инвесторы и эксперты по жесткой ДКП! Да уж, неделька выдалась тяжелой для рынков, хорошо упали на риторике ЦБ, продаже акций РФ американцами и отсутствием позитива на саммите двадцатки.…",
+   "ts": 1797765202.404172
   }
  ],
  "cbr_next": "2026-12-19",
