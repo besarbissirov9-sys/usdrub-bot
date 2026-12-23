@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-22",
  "posted": [
-  "a37aea0acc4042b1",
-  "a2df1c59b83b04d2",
-  "tg:interfaxonline:81791",
-  "b5a255855231bd09",
-  "tg:banksta:105644",
   "bf2a81e346af2af9",
   "1d034d1b8346be91",
   "3809e638d556b208",
@@ -501,16 +496,16 @@
   "tg:banksta:108192",
   "a83663921b2b055c",
   "6238f6dde5b63c8a",
-  "1ba8244517c6281a"
+  "1ba8244517c6281a",
+  "20011a0d12905cf3",
+  "421f76fe065daba8",
+  "tg:interfaxonline:83329",
+  "8ad951452df250a0",
+  "fe1b33fcad97dca0"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:397851",
-   "tg:markettwits:397852",
-   "tg:markettwits:397853",
-   "tg:markettwits:397854",
-   "tg:markettwits:397855",
    "tg:markettwits:397856",
    "tg:markettwits:397891",
    "tg:markettwits:397892",
@@ -605,7 +600,12 @@
    "tg:markettwits:398106",
    "tg:markettwits:398107",
    "tg:markettwits:398108",
-   "tg:markettwits:398109"
+   "tg:markettwits:398109",
+   "tg:markettwits:398110",
+   "tg:markettwits:398111",
+   "tg:markettwits:398112",
+   "tg:markettwits:398113",
+   "tg:markettwits:398114"
   ],
   "russianmacro": [
    "tg:russianmacro:23772",
@@ -790,13 +790,6 @@
    "tg:xtxixty:7126"
   ],
   "banksta": [
-   "tg:banksta:108005",
-   "tg:banksta:108006",
-   "tg:banksta:108007",
-   "tg:banksta:108008",
-   "tg:banksta:108009",
-   "tg:banksta:108010",
-   "tg:banksta:108011",
    "tg:banksta:108012",
    "tg:banksta:108014",
    "tg:banksta:108017",
@@ -889,10 +882,16 @@
    "tg:banksta:108204",
    "tg:banksta:108206",
    "tg:banksta:108195",
-   "tg:banksta:108192"
+   "tg:banksta:108192",
+   "tg:banksta:108207",
+   "tg:banksta:108208",
+   "tg:banksta:108209",
+   "tg:banksta:108210",
+   "tg:banksta:108211",
+   "tg:banksta:108212",
+   "tg:banksta:108213"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:85025",
    "tg:cbrstocks:85026",
    "tg:cbrstocks:85027",
    "tg:cbrstocks:85029",
@@ -991,13 +990,10 @@
    "tg:cbrstocks:85149",
    "tg:cbrstocks:85150",
    "tg:cbrstocks:85151",
-   "tg:cbrstocks:85152"
+   "tg:cbrstocks:85152",
+   "tg:cbrstocks:85153"
   ],
   "rbc_news": [
-   "tg:rbc_news:163137",
-   "tg:rbc_news:163138",
-   "tg:rbc_news:163139",
-   "tg:rbc_news:163135",
    "tg:rbc_news:163140",
    "tg:rbc_news:163141",
    "tg:rbc_news:163131",
@@ -1093,11 +1089,13 @@
    "tg:rbc_news:163281",
    "tg:rbc_news:163282",
    "tg:rbc_news:163284",
-   "tg:rbc_news:163285"
+   "tg:rbc_news:163285",
+   "tg:rbc_news:163286",
+   "tg:rbc_news:163287",
+   "tg:rbc_news:163288",
+   "tg:rbc_news:163289"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83221",
-   "tg:interfaxonline:83222",
    "tg:interfaxonline:83223",
    "tg:interfaxonline:83224",
    "tg:interfaxonline:83225",
@@ -1195,27 +1193,24 @@
    "tg:interfaxonline:83330",
    "tg:interfaxonline:83332",
    "tg:interfaxonline:83333",
-   "tg:interfaxonline:83334"
+   "tg:interfaxonline:83334",
+   "tg:interfaxonline:83335",
+   "tg:interfaxonline:83329"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1797953263.243498,
+   "ts": 1797973043.091122,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1797973043.091122,
+   "ts": 1797987524.9052527,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:banksta:105634",
-  "tg:banksta:105630",
-  "tg:banksta:105626",
-  "a37aea0acc4042b1",
-  "a2df1c59b83b04d2",
   "tg:interfaxonline:81791",
   "b5a255855231bd09",
   "tg:banksta:105644",
@@ -1710,149 +1705,49 @@
   "tg:banksta:108192",
   "a83663921b2b055c",
   "6238f6dde5b63c8a",
-  "1ba8244517c6281a"
+  "1ba8244517c6281a",
+  "20011a0d12905cf3",
+  "421f76fe065daba8",
+  "tg:interfaxonline:83329",
+  "8ad951452df250a0",
+  "fe1b33fcad97dca0"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-22",
-   "headline": "Госдолг США в 2026 году увеличивался почти на семь…",
+   "date": "2026-12-23",
+   "headline": "Средний размер пенсии россиян в ноябре вырос на две тысячи…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797903091.6128592
+   "ts": 1797987543.6507545
   },
   {
-   "date": "2026-12-22",
-   "headline": "На Камчатку из Таиланда доставили двух фигурантов дела о…",
+   "date": "2026-12-23",
+   "headline": "В Центробанке рассказали, кому будут полезны автоплатежи в…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797903093.5554504
+   "ts": 1797987545.5526361
   },
   {
-   "date": "2026-12-22",
-   "headline": "30 млн долларов потратил на личный бункер глава OpenAI Сэм…",
+   "date": "2026-12-23",
+   "headline": "Рубль во вторник вырос в паре с юанем при подготовке…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797903095.5010602
+   "ts": 1797987547.4673676
   },
   {
-   "date": "2026-12-22",
-   "headline": "Канадский доллар начал неделю ростом на фоне падения…",
+   "date": "2026-12-23",
+   "headline": "Лимит финансирования инвестпрограммы «Газпрома» на 2027…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797903097.441633
+   "ts": 1797987549.372298
   },
   {
-   "date": "2026-12-22",
-   "headline": "ЦБ и Минцифры сделают бесплатными для банков платежи в…",
+   "date": "2026-12-23",
+   "headline": "Канадский доллар стабилизируется после ралли на фоне нефти…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1797903099.3817308
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Сбербанк предотвратил хищение 350 миллиардов рублей со…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797926107.8826256
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Сын российского коллекционера попытался признать отца…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797926109.769999
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Соцфонд компенсировал расходы компаниям на охрану труда на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797926111.6465595
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Акции \"Самолета\" впервые упали ниже 200 рублей за штуку",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797926113.5026286
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Рубль удерживает позиции: ставка 14% и налоги поддерживают…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797926115.4633532
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Мэр Москвы подписал постановление о повышении минимальной…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797953300.4163713
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Группа «Медси» разместит флоатер на уровне 4 млрд рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797953302.314484
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "В Италии по международному ордеру задержали и освободили…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797953304.1943932
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "💲ЦБ установил официальный курс доллара ниже ₽83…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797953310.4084234
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Официальный курс доллара снизился до 82 рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797953312.3616498
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Кредитный портфель застройщиков жилья в Сбере достиг 8,3…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797973066.081348
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Индусы хотят получить российский маткапитал и призывают…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797973068.1725173
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "\"Газпром\" прогнозирует рост EBITDA до четырех триллионов…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797973070.1718373
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "\"Сохраняет крепкие позиции\": рубль заметно дорожает к юаню",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797973072.103148
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Внебиржевой курс доллара опустился ниже 82 рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1797973074.0527546
+   "ts": 1797987551.2770996
   }
  ],
  "recent_news": [
