@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-24",
  "posted": [
-  "84c325c7da98cb07",
-  "tg:interfaxonline:81896",
-  "tg:markettwits:394263",
-  "tg:cbrstocks:84421",
-  "dee22c66131bc4f6",
   "b5060355a4c4221c",
   "d6ff5e0686b6ea86",
   "de4a70b07a3fb6d5",
@@ -501,7 +496,12 @@
   "c7bf7b8ee45cde22",
   "11125badc3ba4271",
   "eec010fd5cb8cdee",
-  "1a56aa737bba3ed0"
+  "1a56aa737bba3ed0",
+  "fc221ab9d3305bd8",
+  "98a59f01bd71b745",
+  "76639bbfeafb82c9",
+  "431f16d43060ff5d",
+  "091fa544d46fa5a6"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -1100,11 +1100,6 @@
    "tg:rbc_news:163453"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83312",
-   "tg:interfaxonline:83314",
-   "tg:interfaxonline:83315",
-   "tg:interfaxonline:83316",
-   "tg:interfaxonline:83317",
    "tg:interfaxonline:83318",
    "tg:interfaxonline:83320",
    "tg:interfaxonline:83322",
@@ -1199,27 +1194,27 @@
    "tg:interfaxonline:83440",
    "tg:interfaxonline:83441",
    "tg:interfaxonline:83442",
-   "tg:interfaxonline:83443"
+   "tg:interfaxonline:83443",
+   "tg:interfaxonline:83444",
+   "tg:interfaxonline:83445",
+   "tg:interfaxonline:83446",
+   "tg:interfaxonline:83447",
+   "tg:interfaxonline:83448"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798141555.6020298,
+   "ts": 1798156082.3109488,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1798156082.3109488,
+   "ts": 1798169179.4590409,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "dda151bc51b0ef77",
-  "c6bfce1bae6e475b",
-  "tg:rbc_news:161051",
-  "84c325c7da98cb07",
-  "tg:interfaxonline:81896",
   "tg:markettwits:394263",
   "tg:cbrstocks:84421",
   "dee22c66131bc4f6",
@@ -1714,7 +1709,12 @@
   "c7bf7b8ee45cde22",
   "11125badc3ba4271",
   "eec010fd5cb8cdee",
-  "1a56aa737bba3ed0"
+  "1a56aa737bba3ed0",
+  "fc221ab9d3305bd8",
+  "98a59f01bd71b745",
+  "76639bbfeafb82c9",
+  "431f16d43060ff5d",
+  "091fa544d46fa5a6"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1752,6 +1752,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798156109.3583922
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "«Ростелеком» в 2027 году планирует преодолеть рубеж в 1…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798169198.1877768
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Суд оштрафовал TikTok на четыре миллиона рублей",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798169200.0452054
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Минфин выплатил купонный доход по еврооблигациям в сумме…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798169201.9075966
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "ЦБ объявил официальный курс валют на пятницу",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798169203.7600162
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Минфин выплатил в рублях купон по евробондам с погашением…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798169205.6063917
   }
  ],
  "recent_news": [
