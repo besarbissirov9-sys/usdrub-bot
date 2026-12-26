@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-26",
  "posted": [
-  "e0f2635df1f29af4",
-  "6bc9cc389bbe1d06",
-  "tg:markettwits:394344",
-  "ceae3d13d7aaf10e",
-  "0bf74f48f9daba17",
   "5f9f5fd7b9840a6c",
   "da2bde1ab91d72bc",
   "tg:banksta:105945",
@@ -501,7 +496,12 @@
   "tg:banksta:108475",
   "tg:banksta:108469",
   "tg:banksta:108468",
-  "tg:banksta:108467"
+  "tg:banksta:108467",
+  "b16f479728576bc1",
+  "7b6afc4f10884cba",
+  "219196534a24b043",
+  "7b41c5235aaba876",
+  "4229a83ef32ca2fb"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -794,14 +794,6 @@
    "tg:xtxixty:7145"
   ],
   "banksta": [
-   "tg:banksta:108286",
-   "tg:banksta:108287",
-   "tg:banksta:108288",
-   "tg:banksta:108289",
-   "tg:banksta:108290",
-   "tg:banksta:108291",
-   "tg:banksta:108275",
-   "tg:banksta:108274",
    "tg:banksta:108292",
    "tg:banksta:108293",
    "tg:banksta:108294",
@@ -893,7 +885,15 @@
    "tg:banksta:108475",
    "tg:banksta:108469",
    "tg:banksta:108468",
-   "tg:banksta:108467"
+   "tg:banksta:108467",
+   "tg:banksta:108477",
+   "tg:banksta:108478",
+   "tg:banksta:108479",
+   "tg:banksta:108481",
+   "tg:banksta:108482",
+   "tg:banksta:108483",
+   "tg:banksta:108484",
+   "tg:banksta:108485"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85086",
@@ -998,11 +998,6 @@
    "tg:cbrstocks:85213"
   ],
   "rbc_news": [
-   "tg:rbc_news:163406",
-   "tg:rbc_news:163407",
-   "tg:rbc_news:163408",
-   "tg:rbc_news:163409",
-   "tg:rbc_news:163410",
    "tg:rbc_news:163412",
    "tg:rbc_news:163413",
    "tg:rbc_news:163414",
@@ -1097,11 +1092,14 @@
    "tg:rbc_news:163564",
    "tg:rbc_news:163565",
    "tg:rbc_news:163566",
-   "tg:rbc_news:163567"
+   "tg:rbc_news:163567",
+   "tg:rbc_news:163568",
+   "tg:rbc_news:163569",
+   "tg:rbc_news:163570",
+   "tg:rbc_news:163571",
+   "tg:rbc_news:163573"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83373",
-   "tg:interfaxonline:83374",
    "tg:interfaxonline:83375",
    "tg:interfaxonline:83376",
    "tg:interfaxonline:83378",
@@ -1199,7 +1197,9 @@
    "tg:interfaxonline:83500",
    "tg:interfaxonline:83501",
    "tg:interfaxonline:83502",
-   "tg:interfaxonline:83503"
+   "tg:interfaxonline:83503",
+   "tg:interfaxonline:83505",
+   "tg:interfaxonline:83506"
   ]
  },
  "rate_samples": [
@@ -1207,14 +1207,14 @@
    "ts": 1798298334.9845634,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1798313301.1115198,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "80774148aa384d16",
-  "ba78ca5e733f1fa6",
-  "tg:xtxixty:7040",
-  "e0f2635df1f29af4",
-  "6bc9cc389bbe1d06",
   "tg:markettwits:394344",
   "ceae3d13d7aaf10e",
   "0bf74f48f9daba17",
@@ -1709,7 +1709,12 @@
   "tg:banksta:108475",
   "tg:banksta:108469",
   "tg:banksta:108468",
-  "tg:banksta:108467"
+  "tg:banksta:108467",
+  "b16f479728576bc1",
+  "7b6afc4f10884cba",
+  "219196534a24b043",
+  "7b41c5235aaba876",
+  "4229a83ef32ca2fb"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1852,6 +1857,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798298360.1476514
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Два курса $",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798313342.4219768
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Юань завершил неделю снижением до 12,24 рубля",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798313344.4845285
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "ВТБ привлек 375 млрд рублей по итогам допэмиссии акций",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798313346.5361357
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "ЦБ установил лимит на пополнение счета цифрового рубля в 1…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798313348.7866304
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "ЦБ увеличит лимит пополнения цифровых кошельков до…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798313350.826068
   }
  ],
  "recent_news": [
@@ -2060,7 +2100,7 @@
  "week_cal": "2026-12-21",
  "week_poll": "2026-12-21",
  "week_chart": "2026-12-20",
- "digest_date": "2026-12-25",
+ "digest_date": "2026-12-26",
  "week_fc": "2026-12-25",
  "rate_remind": "2026-12-18"
 }
