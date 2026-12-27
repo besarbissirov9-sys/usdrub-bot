@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-26",
  "posted": [
-  "tg:rbc_news:161196",
-  "c55b729c22eb0fe8",
-  "43704fbe74afaa80",
-  "f7215adca4dae965",
-  "tg:markettwits:394365",
   "tg:banksta:105959",
   "tg:markettwits:394359",
   "a006cf7b43b24fac",
@@ -501,7 +496,12 @@
   "0fdf93b98e110620",
   "bb370ed88e3e47de",
   "66276989f336f44c",
-  "6c4d7ed802eb51fe"
+  "6c4d7ed802eb51fe",
+  "f39fa0234dccae1e",
+  "9aa4d2e97c05b6ef",
+  "babca90aa06cc6ae",
+  "7696bc5f70a72892",
+  "c80100bed9e6c9a0"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -1100,11 +1100,6 @@
    "tg:rbc_news:163574"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83381",
-   "tg:interfaxonline:83382",
-   "tg:interfaxonline:83383",
-   "tg:interfaxonline:83384",
-   "tg:interfaxonline:83385",
    "tg:interfaxonline:83386",
    "tg:interfaxonline:83387",
    "tg:interfaxonline:83388",
@@ -1199,27 +1194,27 @@
    "tg:interfaxonline:83508",
    "tg:interfaxonline:83509",
    "tg:interfaxonline:83510",
-   "tg:interfaxonline:83512"
+   "tg:interfaxonline:83512",
+   "tg:interfaxonline:83515",
+   "tg:interfaxonline:83516",
+   "tg:interfaxonline:83517",
+   "tg:interfaxonline:83518",
+   "tg:interfaxonline:83519"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798313301.1115198,
+   "ts": 1798325788.1828022,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1798325788.1828022,
+   "ts": 1798337412.6721551,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:banksta:105945",
-  "b7202d4f1ff291a2",
-  "e467b84d129055ed",
-  "tg:rbc_news:161196",
-  "c55b729c22eb0fe8",
   "43704fbe74afaa80",
   "f7215adca4dae965",
   "tg:markettwits:394365",
@@ -1714,7 +1709,12 @@
   "0fdf93b98e110620",
   "bb370ed88e3e47de",
   "66276989f336f44c",
-  "6c4d7ed802eb51fe"
+  "6c4d7ed802eb51fe",
+  "f39fa0234dccae1e",
+  "9aa4d2e97c05b6ef",
+  "babca90aa06cc6ae",
+  "7696bc5f70a72892",
+  "c80100bed9e6c9a0"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1752,6 +1752,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798325813.0891345
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Официальный курс доллара опустился до 81,9 рубля",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798337433.347324
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "ЦБ установил официальный курс валют с субботы",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798337435.2453144
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Аналитики дали прогноз по курсу рубля на начало 2027 года",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798337437.137729
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "ЦБ снизил официальный курс доллара на 26 декабря до 81,904…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798337439.0438364
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Официальные курсы валют на 26 декабря: ¥ — ₽12,2364, $ —…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798337440.9475305
   }
  ],
  "recent_news": [
