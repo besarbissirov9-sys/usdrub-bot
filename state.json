@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-27",
  "posted": [
-  "3d132657ef634f4b",
-  "tg:interfaxonline:82089",
-  "eebc77a760fbf06e",
-  "tg:banksta:106095",
-  "92b114f26083b67a",
   "c6a15dc1b4ffafdd",
   "b2513aaf32f4c9c0",
   "tg:cbrstocks:84531",
@@ -501,7 +496,12 @@
   "eff7800b989ac5d2",
   "624e8b478f3939a8",
   "8d6db9e64eef0673",
-  "1775d755f165382f"
+  "1775d755f165382f",
+  "31d69616d847dba1",
+  "5858931f6bb9839d",
+  "f6c2be07d78059b4",
+  "10b0c24aa07d04a7",
+  "55748b19bee0b30d"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -794,12 +794,6 @@
    "tg:xtxixty:7145"
   ],
   "banksta": [
-   "tg:banksta:108381",
-   "tg:banksta:108382",
-   "tg:banksta:108386",
-   "tg:banksta:108388",
-   "tg:banksta:108389",
-   "tg:banksta:108390",
    "tg:banksta:108391",
    "tg:banksta:108407",
    "tg:banksta:108410",
@@ -893,7 +887,13 @@
    "tg:banksta:108534",
    "tg:banksta:108535",
    "tg:banksta:108536",
-   "tg:banksta:108537"
+   "tg:banksta:108537",
+   "tg:banksta:108538",
+   "tg:banksta:108540",
+   "tg:banksta:108541",
+   "tg:banksta:108542",
+   "tg:banksta:108543",
+   "tg:banksta:108544"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85098",
@@ -1100,11 +1100,6 @@
    "tg:rbc_news:163612"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83428",
-   "tg:interfaxonline:83429",
-   "tg:interfaxonline:83430",
-   "tg:interfaxonline:83431",
-   "tg:interfaxonline:83432",
    "tg:interfaxonline:83434",
    "tg:interfaxonline:83435",
    "tg:interfaxonline:83439",
@@ -1199,27 +1194,27 @@
    "tg:interfaxonline:83545",
    "tg:interfaxonline:83546",
    "tg:interfaxonline:83547",
-   "tg:interfaxonline:83548"
+   "tg:interfaxonline:83548",
+   "tg:interfaxonline:83549",
+   "tg:interfaxonline:83550",
+   "tg:interfaxonline:83551",
+   "tg:interfaxonline:83552",
+   "tg:interfaxonline:83553"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798402034.919204,
+   "ts": 1798415091.6134074,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1798415091.6134074,
+   "ts": 1798428158.2327182,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "51c682cd570c5bf7",
-  "9915af65361ba26b",
-  "7aac7acb42d1178e",
-  "3d132657ef634f4b",
-  "tg:interfaxonline:82089",
   "eebc77a760fbf06e",
   "tg:banksta:106095",
   "92b114f26083b67a",
@@ -1714,7 +1709,12 @@
   "eff7800b989ac5d2",
   "624e8b478f3939a8",
   "8d6db9e64eef0673",
-  "1775d755f165382f"
+  "1775d755f165382f",
+  "31d69616d847dba1",
+  "5858931f6bb9839d",
+  "f6c2be07d78059b4",
+  "10b0c24aa07d04a7",
+  "55748b19bee0b30d"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1752,6 +1752,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798415116.536401
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Рубль держится, но в 2027 году его подстерегут новые…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798428173.706105
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Золото дешевеет на фоне ожиданий ставок ФРС и крепкого…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798428175.6338367
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "ЦБ давит на рынок. Вохможен ли сейчас рост?",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798428177.4793103
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Инвесторы словили панику в ОФЗ, средняя ставка по…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798428179.32378
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Был снова в Глобусе (пост 285, 12+)",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798428181.1718037
   }
  ],
  "recent_news": [
