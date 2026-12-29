@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-28",
  "posted": [
-  "393e379a55fc834b",
-  "e0f22352e526d21b",
-  "cea31766be1a2762",
-  "6b65dd9dce6e5d66",
-  "ecf28232499d9b8f",
   "d72849a90877af9c",
   "9c5fc5654b04190c",
   "8e676229be7fc60e",
@@ -501,14 +496,16 @@
   "8133b620b450ed18",
   "681d07a31328e12f",
   "0b11f2956d9d9322",
-  "tg:banksta:108583"
+  "tg:banksta:108583",
+  "6d0c519e494d5bf4",
+  "e356eaa1c166221f",
+  "7a97b4b379f89802",
+  "cdcfac935c858821",
+  "c7f2b0e1224f0133"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398436",
-   "tg:markettwits:398437",
-   "tg:markettwits:398438",
    "tg:markettwits:398439",
    "tg:markettwits:398443",
    "tg:markettwits:398444",
@@ -605,7 +602,10 @@
    "tg:markettwits:398648",
    "tg:markettwits:398649",
    "tg:markettwits:398651",
-   "tg:markettwits:398653"
+   "tg:markettwits:398653",
+   "tg:markettwits:398654",
+   "tg:markettwits:398656",
+   "tg:markettwits:398657"
   ],
   "russianmacro": [
    "tg:russianmacro:23794",
@@ -794,7 +794,6 @@
    "tg:xtxixty:7145"
   ],
   "banksta": [
-   "tg:banksta:108462",
    "tg:banksta:108463",
    "tg:banksta:108465",
    "tg:banksta:108466",
@@ -893,7 +892,8 @@
    "tg:banksta:108596",
    "tg:banksta:108597",
    "tg:banksta:108598",
-   "tg:banksta:108583"
+   "tg:banksta:108583",
+   "tg:banksta:108600"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85117",
@@ -998,9 +998,6 @@
    "tg:cbrstocks:85232"
   ],
   "rbc_news": [
-   "tg:rbc_news:163535",
-   "tg:rbc_news:163536",
-   "tg:rbc_news:163537",
    "tg:rbc_news:163538",
    "tg:rbc_news:163539",
    "tg:rbc_news:163540",
@@ -1097,11 +1094,12 @@
    "tg:rbc_news:163706",
    "tg:rbc_news:163707",
    "tg:rbc_news:163708",
-   "tg:rbc_news:163709"
+   "tg:rbc_news:163709",
+   "tg:rbc_news:163710",
+   "tg:rbc_news:163711",
+   "tg:rbc_news:163712"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83468",
-   "tg:interfaxonline:83469",
    "tg:interfaxonline:83470",
    "tg:interfaxonline:83476",
    "tg:interfaxonline:83477",
@@ -1199,7 +1197,9 @@
    "tg:interfaxonline:83621",
    "tg:interfaxonline:83622",
    "tg:interfaxonline:83623",
-   "tg:interfaxonline:83624"
+   "tg:interfaxonline:83624",
+   "tg:interfaxonline:83625",
+   "tg:interfaxonline:83626"
   ]
  },
  "rate_samples": [
@@ -1207,14 +1207,14 @@
    "ts": 1798496345.9292433,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1798517699.7836802,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "2a4c31ad8bc7c6ec",
-  "d511aa528e3c4c30",
-  "3ad21ef9789b9c2f",
-  "393e379a55fc834b",
-  "e0f22352e526d21b",
   "cea31766be1a2762",
   "6b65dd9dce6e5d66",
   "ecf28232499d9b8f",
@@ -1709,7 +1709,12 @@
   "8133b620b450ed18",
   "681d07a31328e12f",
   "0b11f2956d9d9322",
-  "tg:banksta:108583"
+  "tg:banksta:108583",
+  "6d0c519e494d5bf4",
+  "e356eaa1c166221f",
+  "7a97b4b379f89802",
+  "cdcfac935c858821",
+  "c7f2b0e1224f0133"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1747,6 +1752,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798496381.3450556
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Эксперт: подготовка к ЕГЭ в 2026 году обойдется дороже…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798517717.9220412
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Аксаков назвал средний курс доллара в 2027 году",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798517719.7814627
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Объем ФНБ по итогам 2026 года вырастет на 1 трлн рублей,…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798517721.6268976
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Официальный курс доллара остался на уровне 81 рубля",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798517723.4836743
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Объем гособоронзаказа в России составил 8,2 трлн рублей в…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798517725.3283978
   }
  ],
  "recent_news": [
