@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-30",
  "posted": [
-  "5e500cdafb18fc5f",
-  "00edc587bd1b1d69",
-  "tg:interfaxonline:82241",
-  "e82b15313bcd00ed",
-  "bbed5c1ee05f3c28",
   "9cc2980a87eedfdf",
   "tg:markettwits:395155",
   "tg:banksta:106404",
@@ -501,7 +496,12 @@
   "tg:banksta:108720",
   "tg:rbc_news:163874",
   "ff188985fcb86a05",
-  "9708191113daa2c7"
+  "9708191113daa2c7",
+  "255167506d936d2c",
+  "2f2fb3d7ad5a0cfe",
+  "649ea30b9d531cf5",
+  "tg:rbc_news:163890",
+  "2d9c1035f631acbe"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -608,7 +608,6 @@
    "tg:markettwits:398858"
   ],
   "russianmacro": [
-   "tg:russianmacro:23809",
    "tg:russianmacro:23810",
    "tg:russianmacro:23811",
    "tg:russianmacro:23799",
@@ -707,7 +706,8 @@
    "tg:russianmacro:23955",
    "tg:russianmacro:23956",
    "tg:russianmacro:23957",
-   "tg:russianmacro:23962"
+   "tg:russianmacro:23962",
+   "tg:russianmacro:23968"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -796,19 +796,6 @@
    "tg:xtxixty:7149"
   ],
   "banksta": [
-   "tg:banksta:108529",
-   "tg:banksta:108530",
-   "tg:banksta:108531",
-   "tg:banksta:108532",
-   "tg:banksta:108533",
-   "tg:banksta:108534",
-   "tg:banksta:108535",
-   "tg:banksta:108536",
-   "tg:banksta:108537",
-   "tg:banksta:108538",
-   "tg:banksta:108540",
-   "tg:banksta:108541",
-   "tg:banksta:108542",
    "tg:banksta:108543",
    "tg:banksta:108544",
    "tg:banksta:108549",
@@ -895,7 +882,20 @@
    "tg:banksta:108718",
    "tg:banksta:108719",
    "tg:banksta:108721",
-   "tg:banksta:108720"
+   "tg:banksta:108720",
+   "tg:banksta:108728",
+   "tg:banksta:108731",
+   "tg:banksta:108733",
+   "tg:banksta:108735",
+   "tg:banksta:108736",
+   "tg:banksta:108737",
+   "tg:banksta:108738",
+   "tg:banksta:108739",
+   "tg:banksta:108740",
+   "tg:banksta:108741",
+   "tg:banksta:108742",
+   "tg:banksta:108744",
+   "tg:banksta:108745"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85163",
@@ -1000,19 +1000,6 @@
    "tg:cbrstocks:85283"
   ],
   "rbc_news": [
-   "tg:rbc_news:163611",
-   "tg:rbc_news:163612",
-   "tg:rbc_news:163648",
-   "tg:rbc_news:163649",
-   "tg:rbc_news:163650",
-   "tg:rbc_news:163651",
-   "tg:rbc_news:163652",
-   "tg:rbc_news:163660",
-   "tg:rbc_news:163661",
-   "tg:rbc_news:163662",
-   "tg:rbc_news:163663",
-   "tg:rbc_news:163664",
-   "tg:rbc_news:163665",
    "tg:rbc_news:163666",
    "tg:rbc_news:163667",
    "tg:rbc_news:163668",
@@ -1099,16 +1086,22 @@
    "tg:rbc_news:163871",
    "tg:rbc_news:163872",
    "tg:rbc_news:163873",
-   "tg:rbc_news:163874"
+   "tg:rbc_news:163874",
+   "tg:rbc_news:163877",
+   "tg:rbc_news:163882",
+   "tg:rbc_news:163887",
+   "tg:rbc_news:163888",
+   "tg:rbc_news:163889",
+   "tg:rbc_news:163891",
+   "tg:rbc_news:163892",
+   "tg:rbc_news:163893",
+   "tg:rbc_news:163894",
+   "tg:rbc_news:163895",
+   "tg:rbc_news:163896",
+   "tg:rbc_news:163900",
+   "tg:rbc_news:163890"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83552",
-   "tg:interfaxonline:83553",
-   "tg:interfaxonline:83570",
-   "tg:interfaxonline:83571",
-   "tg:interfaxonline:83573",
-   "tg:interfaxonline:83574",
-   "tg:interfaxonline:83575",
    "tg:interfaxonline:83576",
    "tg:interfaxonline:83580",
    "tg:interfaxonline:83581",
@@ -1201,7 +1194,14 @@
    "tg:interfaxonline:83711",
    "tg:interfaxonline:83712",
    "tg:interfaxonline:83713",
-   "tg:interfaxonline:83714"
+   "tg:interfaxonline:83714",
+   "tg:interfaxonline:83715",
+   "tg:interfaxonline:83717",
+   "tg:interfaxonline:83718",
+   "tg:interfaxonline:83719",
+   "tg:interfaxonline:83720",
+   "tg:interfaxonline:83721",
+   "tg:interfaxonline:83722"
   ]
  },
  "rate_samples": [
@@ -1209,14 +1209,14 @@
    "ts": 1798647044.5151994,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1798668526.42414,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "tg:rbc_news:161618",
-  "c4b38add0d0f31cd",
-  "tg:rbc_news:161613",
-  "5e500cdafb18fc5f",
-  "00edc587bd1b1d69",
   "tg:interfaxonline:82241",
   "e82b15313bcd00ed",
   "bbed5c1ee05f3c28",
@@ -1711,114 +1711,49 @@
   "tg:banksta:108720",
   "tg:rbc_news:163874",
   "ff188985fcb86a05",
-  "9708191113daa2c7"
+  "9708191113daa2c7",
+  "255167506d936d2c",
+  "2f2fb3d7ad5a0cfe",
+  "649ea30b9d531cf5",
+  "tg:rbc_news:163890",
+  "2d9c1035f631acbe"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-30",
-   "headline": "Девелопер «Самолет» договорился о санации банками на 441,5…",
+   "date": "2026-12-31",
+   "headline": "Канадский доллар слегка ослаб на фоне роста доллара США…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798594012.9584692
+   "ts": 1798668545.7786415
   },
   {
-   "date": "2026-12-30",
-   "headline": "Казахстанский тенге сильнее всех подорожал к доллару за год",
+   "date": "2026-12-31",
+   "headline": "Биржевые цены на газ в Европе опустились ниже 697 долларов…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798594014.90268
+   "ts": 1798668547.7072635
   },
   {
-   "date": "2026-12-30",
-   "headline": "РБК: \"Магнит\" до конца года может продать недвижимость на…",
+   "date": "2026-12-31",
+   "headline": "Росавиации выделят 3,5 миллиарда рублей на субсидирование…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798594016.9265327
+   "ts": 1798668549.6119826
   },
   {
-   "date": "2026-12-30",
-   "headline": "«Самолет» заключил соглашение о санации с банками на 441,5…",
+   "date": "2026-12-31",
+   "headline": "🎄 Торговый 2026 год на Мосбирже почти завершился, пришло…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798594018.8700705
+   "ts": 1798668551.5182061
   },
   {
-   "date": "2026-12-30",
-   "headline": "500 рублей с пассажира на рейсах российских авиакомпаний и…",
+   "date": "2026-12-31",
+   "headline": "Курс юаня к рублю на Мосбирже обновил максимум с середины…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798594020.8310852
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Банк России купил юаней на внутреннем рынке на 7,5…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798618379.8102765
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Бюджет в 2026 году получит около 800 млрд рублей налога с…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798618381.68727
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Акционеры «Озона» утвердили дивиденды за 9 месяцев в 120…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798618383.6576326
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Москва закупила 182 электробуса ЛиАЗ по контракту…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798618385.489613
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Мошенники развели топ-менеджера банка «Траст» на 452 млн…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798618387.5890262
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Официальный курс доллара по итогам 2026 года вырос на 6%",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798647060.5994613
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Россияне начали сдавать свои кредиты в аренду и…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798647062.4296448
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "💲ЦБ установил официальный курс доллара выше ₽83…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798647065.445904
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Snapchat выплатит до 500 миллионов долларов по соглашению…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798647067.267491
-  },
-  {
-   "date": "2026-12-30",
-   "headline": "Официальный курс доллара ЦБ вырос за 2026 год на 4,77 рубля",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798647069.0961285
+   "ts": 1798668553.4108248
   }
  ],
  "recent_news": [
