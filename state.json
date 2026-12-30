@@ -1,12 +1,7 @@
 {
  "last_rate": 80.81,
- "summary_date": "2026-12-29",
+ "summary_date": "2026-12-30",
  "posted": [
-  "d8892938d0f28624",
-  "96256247323c9ed1",
-  "af1220bd53680780",
-  "d717df25ab355d73",
-  "4172a32f71183e1d",
   "tg:markettwits:395139",
   "fff87c3e16a5ed3f",
   "tg:rbc_news:161618",
@@ -501,30 +496,16 @@
   "76e88d2fe94952fb",
   "db5751a4fddab81a",
   "b009f417f61af52d",
-  "tg:banksta:108653"
+  "tg:banksta:108653",
+  "5bda2c0e8ffeee67",
+  "dc707137e5f5734f",
+  "487b11132673a685",
+  "d706d7e75c344c63",
+  "tg:banksta:108687"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398490",
-   "tg:markettwits:398491",
-   "tg:markettwits:398492",
-   "tg:markettwits:398493",
-   "tg:markettwits:398494",
-   "tg:markettwits:398496",
-   "tg:markettwits:398497",
-   "tg:markettwits:398498",
-   "tg:markettwits:398499",
-   "tg:markettwits:398500",
-   "tg:markettwits:398501",
-   "tg:markettwits:398503",
-   "tg:markettwits:398504",
-   "tg:markettwits:398505",
-   "tg:markettwits:398507",
-   "tg:markettwits:398508",
-   "tg:markettwits:398509",
-   "tg:markettwits:398583",
-   "tg:markettwits:398584",
    "tg:markettwits:398585",
    "tg:markettwits:398586",
    "tg:markettwits:398587",
@@ -605,11 +586,28 @@
    "tg:markettwits:398774",
    "tg:markettwits:398775",
    "tg:markettwits:398776",
-   "tg:markettwits:398777"
+   "tg:markettwits:398777",
+   "tg:markettwits:398794",
+   "tg:markettwits:398796",
+   "tg:markettwits:398797",
+   "tg:markettwits:398798",
+   "tg:markettwits:398799",
+   "tg:markettwits:398800",
+   "tg:markettwits:398801",
+   "tg:markettwits:398802",
+   "tg:markettwits:398803",
+   "tg:markettwits:398804",
+   "tg:markettwits:398805",
+   "tg:markettwits:398806",
+   "tg:markettwits:398807",
+   "tg:markettwits:398808",
+   "tg:markettwits:398809",
+   "tg:markettwits:398810",
+   "tg:markettwits:398811",
+   "tg:markettwits:398812",
+   "tg:markettwits:398813"
   ],
   "russianmacro": [
-   "tg:russianmacro:23805",
-   "tg:russianmacro:23806",
    "tg:russianmacro:23807",
    "tg:russianmacro:23809",
    "tg:russianmacro:23810",
@@ -707,7 +705,9 @@
    "tg:russianmacro:23943",
    "tg:russianmacro:23952",
    "tg:russianmacro:23953",
-   "tg:russianmacro:23955"
+   "tg:russianmacro:23955",
+   "tg:russianmacro:23956",
+   "tg:russianmacro:23957"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -791,21 +791,10 @@
    "tg:xtxixty:7136",
    "tg:xtxixty:7137",
    "tg:xtxixty:7141",
-   "tg:xtxixty:7145"
+   "tg:xtxixty:7145",
+   "tg:xtxixty:7146"
   ],
   "banksta": [
-   "tg:banksta:108504",
-   "tg:banksta:108506",
-   "tg:banksta:108507",
-   "tg:banksta:108508",
-   "tg:banksta:108511",
-   "tg:banksta:108512",
-   "tg:banksta:108513",
-   "tg:banksta:108514",
-   "tg:banksta:108515",
-   "tg:banksta:108516",
-   "tg:banksta:108518",
-   "tg:banksta:108509",
    "tg:banksta:108517",
    "tg:banksta:108520",
    "tg:banksta:108521",
@@ -893,11 +882,21 @@
    "tg:banksta:108671",
    "tg:banksta:108672",
    "tg:banksta:108670",
-   "tg:banksta:108653"
+   "tg:banksta:108653",
+   "tg:banksta:108673",
+   "tg:banksta:108675",
+   "tg:banksta:108677",
+   "tg:banksta:108679",
+   "tg:banksta:108680",
+   "tg:banksta:108681",
+   "tg:banksta:108682",
+   "tg:banksta:108684",
+   "tg:banksta:108685",
+   "tg:banksta:108686",
+   "tg:banksta:108688",
+   "tg:banksta:108687"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:85150",
-   "tg:cbrstocks:85151",
    "tg:cbrstocks:85152",
    "tg:cbrstocks:85153",
    "tg:cbrstocks:85154",
@@ -995,25 +994,11 @@
    "tg:cbrstocks:85263",
    "tg:cbrstocks:85264",
    "tg:cbrstocks:85265",
-   "tg:cbrstocks:85266"
+   "tg:cbrstocks:85266",
+   "tg:cbrstocks:85267",
+   "tg:cbrstocks:85268"
   ],
   "rbc_news": [
-   "tg:rbc_news:163573",
-   "tg:rbc_news:163574",
-   "tg:rbc_news:163576",
-   "tg:rbc_news:163577",
-   "tg:rbc_news:163578",
-   "tg:rbc_news:163579",
-   "tg:rbc_news:163580",
-   "tg:rbc_news:163581",
-   "tg:rbc_news:163582",
-   "tg:rbc_news:163583",
-   "tg:rbc_news:163584",
-   "tg:rbc_news:163585",
-   "tg:rbc_news:163586",
-   "tg:rbc_news:163587",
-   "tg:rbc_news:163589",
-   "tg:rbc_news:163591",
    "tg:rbc_news:163592",
    "tg:rbc_news:163593",
    "tg:rbc_news:163594",
@@ -1097,20 +1082,25 @@
    "tg:rbc_news:163808",
    "tg:rbc_news:163810",
    "tg:rbc_news:163811",
-   "tg:rbc_news:163812"
+   "tg:rbc_news:163812",
+   "tg:rbc_news:163813",
+   "tg:rbc_news:163814",
+   "tg:rbc_news:163815",
+   "tg:rbc_news:163816",
+   "tg:rbc_news:163817",
+   "tg:rbc_news:163818",
+   "tg:rbc_news:163819",
+   "tg:rbc_news:163820",
+   "tg:rbc_news:163821",
+   "tg:rbc_news:163822",
+   "tg:rbc_news:163823",
+   "tg:rbc_news:163824",
+   "tg:rbc_news:163825",
+   "tg:rbc_news:163826",
+   "tg:rbc_news:163827",
+   "tg:rbc_news:163828"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83524",
-   "tg:interfaxonline:83525",
-   "tg:interfaxonline:83526",
-   "tg:interfaxonline:83527",
-   "tg:interfaxonline:83528",
-   "tg:interfaxonline:83529",
-   "tg:interfaxonline:83530",
-   "tg:interfaxonline:83531",
-   "tg:interfaxonline:83532",
-   "tg:interfaxonline:83533",
-   "tg:interfaxonline:83534",
    "tg:interfaxonline:83535",
    "tg:interfaxonline:83536",
    "tg:interfaxonline:83537",
@@ -1199,27 +1189,28 @@
    "tg:interfaxonline:83678",
    "tg:interfaxonline:83679",
    "tg:interfaxonline:83680",
-   "tg:interfaxonline:83681"
+   "tg:interfaxonline:83681",
+   "tg:interfaxonline:83682",
+   "tg:interfaxonline:83683",
+   "tg:interfaxonline:83684",
+   "tg:interfaxonline:83685",
+   "tg:interfaxonline:83686",
+   "tg:interfaxonline:83688",
+   "tg:interfaxonline:83689",
+   "tg:interfaxonline:83691",
+   "tg:interfaxonline:83692",
+   "tg:interfaxonline:83693",
+   "tg:interfaxonline:83694"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798576056.3641655,
-   "usd": null,
-   "cny": null
-  },
-  {
-   "ts": 1798593989.8808649,
+   "ts": 1798618363.8102057,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "f6907c38fe59eb8a",
-  "34074a76c8628bfd",
-  "36b3e6a201ab512e",
-  "d8892938d0f28624",
-  "96256247323c9ed1",
   "af1220bd53680780",
   "d717df25ab355d73",
   "4172a32f71183e1d",
@@ -1714,7 +1705,12 @@
   "76e88d2fe94952fb",
   "db5751a4fddab81a",
   "b009f417f61af52d",
-  "tg:banksta:108653"
+  "tg:banksta:108653",
+  "5bda2c0e8ffeee67",
+  "dc707137e5f5734f",
+  "487b11132673a685",
+  "d706d7e75c344c63",
+  "tg:banksta:108687"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1752,14 +1748,44 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798594020.8310852
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Банк России купил юаней на внутреннем рынке на 7,5…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798618379.8102765
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Бюджет в 2026 году получит около 800 млрд рублей налога с…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798618381.68727
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Акционеры «Озона» утвердили дивиденды за 9 месяцев в 120…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798618383.6576326
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Москва закупила 182 электробуса ЛиАЗ по контракту…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798618385.489613
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Мошенники развели топ-менеджера банка «Траст» на 452 млн…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798618387.5890262
   }
  ],
  "recent_news": [
-  {
-   "title": "Точка перелома в долговом анализе- когда не нужно гадать",
-   "text": "Точка перелома в долговом анализе- когда не нужно гадать Коллеги как всегда по пятница разбираем Ваши вопросы. Сегодня поговорим про точку перелома в оценке облигаций👇 18 декабря ЦБ оставил ставку 14% с жестким сигналом. Длинные ОФЗ снова откатились к минимумам года, а инвесторы еще крепче обняли флоатеры. Их легко… Коллеги как всегда по пятница разбираем Ваши вопросы. Сегодня поговорим про точку перелома в оценке облигаций👇 18 декабря ЦБ оставил ставку 14% с жестким сигналом. Длинные ОФЗ снова откатились к минимумам года, а инвесторы еще крепче обняли флоатеры. Их легко понять — ожог…",
-   "ts": 1798236229.5610142
-  },
   {
    "title": "Как решения о ставке ЦБ влияют на рынок",
    "text": "Как решения о ставке ЦБ влияют на рынок Только сегодня разместил топик про нынешний год, наглядно показывающий, что динамика рынка после решения ЦБ о ставке целиком и полностью зависит от того, какой был прогноз до ставки и что сделал со ставкой ЦБ. И такое у нас давным-давно с 2023-го года точно.… Только сегодня разместил топик про нынешний год, наглядно показывающий, что динамика рынка после решения ЦБ о ставке целиком и полностью зависит от того, какой был прогноз до ставки и что сделал со ставкой ЦБ. И такое у нас давным-давно с 2023-го года точно. 14.08.23 ЦБ неожиданно повысил ставку с…",
@@ -1954,6 +1980,11 @@
    "title": "Новогоднее ралли с отрицательным ростом🔥 Акции и инвестиции",
    "text": "Новогоднее ралли с отрицательным ростом🔥 Акции и инвестиции 📈 ИВА +7.5% Сбербанк получил право распоряжаться 16,52% голосов в капитале IVA Technologies – разработчика программного обеспечения из Иннополиса. До этого банку принадлежало 14,63% голосов. Таким образом, доля выросла почти на 1,9 процентного пункта.… 📈 ИВА +7.5% Сбербанк получил право распоряжаться 16,52% голосов в капитале IVA Technologies – разработчика программного обеспечения из Иннополиса. До этого банку принадлежало 14,63% голосов. Таким образом, доля выросла почти на 1,9 процентного пункта. Основанием стало приобретение…",
    "ts": 1798594020.8323853
+  },
+  {
+   "title": "Лидеры 2026 года. Какие у них перспективы?",
+   "text": "Лидеры 2026 года. Какие у них перспективы? На прошлой неделе мы рассматривали аутсайдеров, а сейчас пришло время для лидеров этого года :) Таких набралось не очень много, потому что условия для рынка оказались не очень благоприятными. Однако отдельные бумаги сумели неплохо вырасти — дошло даже до… На прошлой неделе мы рассматривали аутсайдеров, а сейчас пришло время для лидеров этого года :) Таких набралось не очень много, потому что условия для рынка оказались не очень благоприятными. Однако отдельные бумаги сумели неплохо вырасти — дошло даже до того, что некоторые из них заканчивают год…",
+   "ts": 1798618387.5894115
   }
  ],
  "cbr_next": "2026-12-30",
