@@ -2,12 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-31",
  "posted": [
-  "567c4fe69e9139a3",
-  "e503513f167e6c5f",
-  "tg:rbc_news:161664",
-  "tg:banksta:106436",
-  "a00229b77358be20",
-  "db84cc93d7ba405a",
   "e009a2fa6205d16d",
   "d1f2a7f213308527",
   "tg:banksta:106451",
@@ -501,16 +495,17 @@
   "ea22d5f0a9f2c3cc",
   "tg:markettwits:398852",
   "367f77a7eb890c51",
-  "b8edc9d02db83824"
+  "b8edc9d02db83824",
+  "d173e5ecc890dc6c",
+  "d20ccfa2683c5e7a",
+  "47a584ebb742cf08",
+  "b4fd8a7db46c520f",
+  "c9943845108b32ba",
+  "cac097bd703092ec"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398641",
-   "tg:markettwits:398642",
-   "tg:markettwits:398643",
-   "tg:markettwits:398644",
-   "tg:markettwits:398645",
    "tg:markettwits:398646",
    "tg:markettwits:398647",
    "tg:markettwits:398648",
@@ -605,7 +600,12 @@
    "tg:markettwits:398862",
    "tg:markettwits:398863",
    "tg:markettwits:398864",
-   "tg:markettwits:398852"
+   "tg:markettwits:398852",
+   "tg:markettwits:398865",
+   "tg:markettwits:398866",
+   "tg:markettwits:398867",
+   "tg:markettwits:398868",
+   "tg:markettwits:398869"
   ],
   "russianmacro": [
    "tg:russianmacro:23799",
@@ -797,10 +797,6 @@
    "tg:xtxixty:7147"
   ],
   "banksta": [
-   "tg:banksta:108584",
-   "tg:banksta:108585",
-   "tg:banksta:108586",
-   "tg:banksta:108588",
    "tg:banksta:108590",
    "tg:banksta:108591",
    "tg:banksta:108592",
@@ -896,7 +892,11 @@
    "tg:banksta:108783",
    "tg:banksta:108784",
    "tg:banksta:108786",
-   "tg:banksta:108791"
+   "tg:banksta:108791",
+   "tg:banksta:108792",
+   "tg:banksta:108793",
+   "tg:banksta:108795",
+   "tg:banksta:108796"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85165",
@@ -1001,12 +1001,6 @@
    "tg:cbrstocks:85285"
   ],
   "rbc_news": [
-   "tg:rbc_news:163758",
-   "tg:rbc_news:163787",
-   "tg:rbc_news:163788",
-   "tg:rbc_news:163789",
-   "tg:rbc_news:163791",
-   "tg:rbc_news:163792",
    "tg:rbc_news:163793",
    "tg:rbc_news:163794",
    "tg:rbc_news:163798",
@@ -1100,10 +1094,15 @@
    "tg:rbc_news:163930",
    "tg:rbc_news:163931",
    "tg:rbc_news:163932",
-   "tg:rbc_news:163933"
+   "tg:rbc_news:163933",
+   "tg:rbc_news:163934",
+   "tg:rbc_news:163935",
+   "tg:rbc_news:163936",
+   "tg:rbc_news:163937",
+   "tg:rbc_news:163938",
+   "tg:rbc_news:163939"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83638",
    "tg:interfaxonline:83640",
    "tg:interfaxonline:83641",
    "tg:interfaxonline:83642",
@@ -1202,7 +1201,8 @@
    "tg:interfaxonline:83745",
    "tg:interfaxonline:83746",
    "tg:interfaxonline:83747",
-   "tg:interfaxonline:83748"
+   "tg:interfaxonline:83748",
+   "tg:interfaxonline:83749"
   ]
  },
  "rate_samples": [
@@ -1210,14 +1210,14 @@
    "ts": 1798738434.33226,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1798757405.2076108,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "7ed2f1f433868949",
-  "1e9b9678866f494b",
-  "7e167081655afb0b",
-  "567c4fe69e9139a3",
-  "e503513f167e6c5f",
   "tg:rbc_news:161664",
   "tg:banksta:106436",
   "a00229b77358be20",
@@ -1712,149 +1712,49 @@
   "ea22d5f0a9f2c3cc",
   "tg:markettwits:398852",
   "367f77a7eb890c51",
-  "b8edc9d02db83824"
+  "b8edc9d02db83824",
+  "d20ccfa2683c5e7a",
+  "47a584ebb742cf08",
+  "b4fd8a7db46c520f",
+  "c9943845108b32ba",
+  "cac097bd703092ec"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2026-12-31",
-   "headline": "Канадский доллар слегка ослаб на фоне роста доллара США…",
+   "date": "2027-01-01",
+   "headline": "Минимальная зарплата в Подмосковье увеличилась до 30 тысяч…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798668545.7786415
+   "ts": 1798757446.9079967
   },
   {
-   "date": "2026-12-31",
-   "headline": "Биржевые цены на газ в Европе опустились ниже 697 долларов…",
+   "date": "2027-01-01",
+   "headline": "Минимальный размер пенсии с городской доплатой в Москве…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798668547.7072635
+   "ts": 1798757448.9861128
   },
   {
-   "date": "2026-12-31",
-   "headline": "Росавиации выделят 3,5 миллиарда рублей на субсидирование…",
+   "date": "2027-01-01",
+   "headline": "Прожиточный минимум в Москве вырос до 26 432 рублей",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798668549.6119826
+   "ts": 1798757451.0857887
   },
   {
-   "date": "2026-12-31",
-   "headline": "🎄 Торговый 2026 год на Мосбирже почти завершился, пришло…",
+   "date": "2027-01-01",
+   "headline": "Выплаты по больничным для самозанятых увеличатся до 37…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798668551.5182061
+   "ts": 1798757453.3132079
   },
   {
-   "date": "2026-12-31",
-   "headline": "Курс юаня к рублю на Мосбирже обновил максимум с середины…",
+   "date": "2027-01-01",
+   "headline": "Минимальный размер оплаты труда в России превысил 28 тысяч…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798668553.4108248
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Рубль на старте 2027 года: ставка против нефти и немного…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798684553.0985034
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Отрицательное сальдо внешней торговли Украины составило…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798684554.9308043
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Что произошло за день: среда, 30 декабря 📌 15 человек…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798684556.779364
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Владелица сети магазинов одежды Finn Flare Ксения Рясова…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798684558.632324
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Курс евро к доллару готовится показать сильнейшее снижение…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798684560.4617527
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Белгородская область получила 2,1 млрд рублей на жилье для…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798710563.730981
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Доходы бюджета Петербурга превысили 1,5 триллиона рублей в…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798710565.7014499
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Доллар близок к лучшему году с 2015-го, иена - у черты…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798710567.6585262
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Юань на Мосбирже вырос за 2026 год на 1,2 рубля",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798710569.580793
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Банк России поднял курс доллара на праздники до 83 рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798710571.4831808
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Доллар сохранит статус мировой валюты, несмотря на…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798738525.0417364
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "С Наступающим Новым годом, Друзья!!! Желаем Вам увидеть…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798738527.1107543
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "🇷🇺#fx #россия ЦБ установил официальные курсы валют на 31…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798738529.1551278
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "ЦБ поднял официальный курс доллара на 31 декабря до 83…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798738531.235922
-  },
-  {
-   "date": "2026-12-31",
-   "headline": "Объем торгов паями ПИФов на Мосбирже достиг рекордных 129…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798738533.2786417
+   "ts": 1798757455.350488
   }
  ],
  "recent_news": [
