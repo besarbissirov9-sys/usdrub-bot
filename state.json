@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-30",
  "posted": [
-  "9cc2980a87eedfdf",
-  "tg:markettwits:395155",
-  "tg:banksta:106404",
-  "a52c3761afe1c3ba",
-  "tg:rbc_news:161641",
   "tg:markettwits:395182",
   "tg:rbc_news:161633",
   "tg:banksta:106420",
@@ -501,7 +496,12 @@
   "2f2fb3d7ad5a0cfe",
   "649ea30b9d531cf5",
   "tg:rbc_news:163890",
-  "2d9c1035f631acbe"
+  "2d9c1035f631acbe",
+  "00b4280974578f50",
+  "d2310895768cf6d7",
+  "tg:interfaxonline:83716",
+  "tg:banksta:108734",
+  "5701db4a8b3e7669"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -796,9 +796,6 @@
    "tg:xtxixty:7149"
   ],
   "banksta": [
-   "tg:banksta:108543",
-   "tg:banksta:108544",
-   "tg:banksta:108549",
    "tg:banksta:108550",
    "tg:banksta:108552",
    "tg:banksta:108554",
@@ -895,7 +892,10 @@
    "tg:banksta:108741",
    "tg:banksta:108742",
    "tg:banksta:108744",
-   "tg:banksta:108745"
+   "tg:banksta:108745",
+   "tg:banksta:108746",
+   "tg:banksta:108749",
+   "tg:banksta:108734"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85163",
@@ -1102,10 +1102,6 @@
    "tg:rbc_news:163890"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83576",
-   "tg:interfaxonline:83580",
-   "tg:interfaxonline:83581",
-   "tg:interfaxonline:83582",
    "tg:interfaxonline:83583",
    "tg:interfaxonline:83584",
    "tg:interfaxonline:83586",
@@ -1201,27 +1197,26 @@
    "tg:interfaxonline:83719",
    "tg:interfaxonline:83720",
    "tg:interfaxonline:83721",
-   "tg:interfaxonline:83722"
+   "tg:interfaxonline:83722",
+   "tg:interfaxonline:83723",
+   "tg:interfaxonline:83724",
+   "tg:interfaxonline:83725",
+   "tg:interfaxonline:83716"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798647044.5151994,
+   "ts": 1798668526.42414,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1798668526.42414,
+   "ts": 1798684535.0140038,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:interfaxonline:82241",
-  "e82b15313bcd00ed",
-  "bbed5c1ee05f3c28",
-  "9cc2980a87eedfdf",
-  "tg:markettwits:395155",
   "tg:banksta:106404",
   "a52c3761afe1c3ba",
   "tg:rbc_news:161641",
@@ -1716,7 +1711,12 @@
   "2f2fb3d7ad5a0cfe",
   "649ea30b9d531cf5",
   "tg:rbc_news:163890",
-  "2d9c1035f631acbe"
+  "2d9c1035f631acbe",
+  "00b4280974578f50",
+  "d2310895768cf6d7",
+  "tg:interfaxonline:83716",
+  "tg:banksta:108734",
+  "5701db4a8b3e7669"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1754,6 +1754,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798668553.4108248
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Рубль на старте 2027 года: ставка против нефти и немного…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798684553.0985034
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Отрицательное сальдо внешней торговли Украины составило…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798684554.9308043
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Что произошло за день: среда, 30 декабря 📌 15 человек…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798684556.779364
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Владелица сети магазинов одежды Finn Flare Ксения Рясова…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798684558.632324
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Курс евро к доллару готовится показать сильнейшее снижение…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798684560.4617527
   }
  ],
  "recent_news": [
