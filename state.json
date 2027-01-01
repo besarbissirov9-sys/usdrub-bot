@@ -1,12 +1,7 @@
 {
  "last_rate": 80.81,
- "summary_date": "2026-12-31",
+ "summary_date": "2027-01-01",
  "posted": [
-  "tg:russianmacro:23789",
-  "40ac09c4408f052d",
-  "tg:interfaxonline:82295",
-  "tg:cbrstocks:84586",
-  "90874dddcb7d4a68",
   "tg:rbc_news:161701",
   "9fdd7717e564ef8c",
   "c63f33daf0fe5061",
@@ -501,14 +496,16 @@
   "5416eb1bb9a0c70c",
   "db2873537bd341ca",
   "7d4d44dc4f3f256b",
-  "3d91374a2f36403b"
+  "3d91374a2f36403b",
+  "ec8c77bc5bf1e445",
+  "d5115b89586d5da9",
+  "a0fba516c562f10d",
+  "9dc4a117011a86b5",
+  "f845c88e2dcb8c92"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398646",
-   "tg:markettwits:398647",
-   "tg:markettwits:398648",
    "tg:markettwits:398649",
    "tg:markettwits:398651",
    "tg:markettwits:398653",
@@ -605,10 +602,12 @@
    "tg:markettwits:398866",
    "tg:markettwits:398867",
    "tg:markettwits:398868",
-   "tg:markettwits:398869"
+   "tg:markettwits:398869",
+   "tg:markettwits:398870",
+   "tg:markettwits:398871",
+   "tg:markettwits:398872"
   ],
   "russianmacro": [
-   "tg:russianmacro:23799",
    "tg:russianmacro:23812",
    "tg:russianmacro:23817",
    "tg:russianmacro:23818",
@@ -707,7 +706,8 @@
    "tg:russianmacro:23962",
    "tg:russianmacro:23968",
    "tg:russianmacro:23954",
-   "tg:russianmacro:23974"
+   "tg:russianmacro:23974",
+   "tg:russianmacro:23958"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -797,12 +797,6 @@
    "tg:xtxixty:7147"
   ],
   "banksta": [
-   "tg:banksta:108594",
-   "tg:banksta:108596",
-   "tg:banksta:108597",
-   "tg:banksta:108598",
-   "tg:banksta:108583",
-   "tg:banksta:108600",
    "tg:banksta:108610",
    "tg:banksta:108619",
    "tg:banksta:108620",
@@ -896,10 +890,15 @@
    "tg:banksta:108798",
    "tg:banksta:108799",
    "tg:banksta:108806",
-   "tg:banksta:108814"
+   "tg:banksta:108814",
+   "tg:banksta:108818",
+   "tg:banksta:108819",
+   "tg:banksta:108820",
+   "tg:banksta:108821",
+   "tg:banksta:108822",
+   "tg:banksta:108823"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:85165",
    "tg:cbrstocks:85166",
    "tg:cbrstocks:85167",
    "tg:cbrstocks:85168",
@@ -998,19 +997,10 @@
    "tg:cbrstocks:85282",
    "tg:cbrstocks:85283",
    "tg:cbrstocks:85284",
-   "tg:cbrstocks:85285"
+   "tg:cbrstocks:85285",
+   "tg:cbrstocks:85269"
   ],
   "rbc_news": [
-   "tg:rbc_news:163793",
-   "tg:rbc_news:163794",
-   "tg:rbc_news:163798",
-   "tg:rbc_news:163799",
-   "tg:rbc_news:163800",
-   "tg:rbc_news:163801",
-   "tg:rbc_news:163802",
-   "tg:rbc_news:163803",
-   "tg:rbc_news:163804",
-   "tg:rbc_news:163806",
    "tg:rbc_news:163807",
    "tg:rbc_news:163808",
    "tg:rbc_news:163810",
@@ -1100,17 +1090,19 @@
    "tg:rbc_news:163936",
    "tg:rbc_news:163937",
    "tg:rbc_news:163938",
-   "tg:rbc_news:163939"
+   "tg:rbc_news:163939",
+   "tg:rbc_news:163940",
+   "tg:rbc_news:163941",
+   "tg:rbc_news:163942",
+   "tg:rbc_news:163943",
+   "tg:rbc_news:163944",
+   "tg:rbc_news:163945",
+   "tg:rbc_news:163946",
+   "tg:rbc_news:163947",
+   "tg:rbc_news:163948",
+   "tg:rbc_news:163949"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83640",
-   "tg:interfaxonline:83641",
-   "tg:interfaxonline:83642",
-   "tg:interfaxonline:83643",
-   "tg:interfaxonline:83644",
-   "tg:interfaxonline:83645",
-   "tg:interfaxonline:83646",
-   "tg:interfaxonline:83648",
    "tg:interfaxonline:83649",
    "tg:interfaxonline:83650",
    "tg:interfaxonline:83652",
@@ -1202,27 +1194,25 @@
    "tg:interfaxonline:83746",
    "tg:interfaxonline:83747",
    "tg:interfaxonline:83748",
-   "tg:interfaxonline:83749"
+   "tg:interfaxonline:83749",
+   "tg:interfaxonline:83750",
+   "tg:interfaxonline:83751",
+   "tg:interfaxonline:83752",
+   "tg:interfaxonline:83753",
+   "tg:interfaxonline:83754",
+   "tg:interfaxonline:83755",
+   "tg:interfaxonline:83756",
+   "tg:interfaxonline:83757"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798757405.2076108,
-   "usd": null,
-   "cny": null
-  },
-  {
-   "ts": 1798773658.8363523,
+   "ts": 1798802787.501736,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "d1f2a7f213308527",
-  "tg:banksta:106451",
-  "bae91d3ac10bd7cd",
-  "714baa20cf2a38e8",
-  "tg:russianmacro:23789",
   "40ac09c4408f052d",
   "tg:interfaxonline:82295",
   "tg:cbrstocks:84586",
@@ -1717,7 +1707,12 @@
   "5416eb1bb9a0c70c",
   "db2873537bd341ca",
   "7d4d44dc4f3f256b",
-  "3d91374a2f36403b"
+  "3d91374a2f36403b",
+  "ec8c77bc5bf1e445",
+  "d5115b89586d5da9",
+  "a0fba516c562f10d",
+  "9dc4a117011a86b5",
+  "f845c88e2dcb8c92"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1790,6 +1785,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798773756.1356807
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "С 1 февраля маткапитал при рождении двойни превысит 1 млн…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798802808.6747723
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Читатель предложил судить ИИ двумя мерами — точностью и…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798802810.5880475
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "💼 Итоги 66 месяцев инвестиций — сильнее отдалился от 10…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798802812.61659
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Размер маткапитала впервые превысит миллион рублей",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798802814.5219827
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Максимальная сумма пособия по больничным вырастет до 239…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798802816.4220319
   }
  ],
  "recent_news": [
