@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2026-12-31",
  "posted": [
-  "e009a2fa6205d16d",
-  "d1f2a7f213308527",
-  "tg:banksta:106451",
-  "bae91d3ac10bd7cd",
-  "714baa20cf2a38e8",
   "tg:russianmacro:23789",
   "40ac09c4408f052d",
   "tg:interfaxonline:82295",
@@ -501,7 +496,12 @@
   "47a584ebb742cf08",
   "b4fd8a7db46c520f",
   "c9943845108b32ba",
-  "cac097bd703092ec"
+  "cac097bd703092ec",
+  "f0ceb306a04576d0",
+  "5416eb1bb9a0c70c",
+  "db2873537bd341ca",
+  "7d4d44dc4f3f256b",
+  "3d91374a2f36403b"
  ],
  "key_rate": 14.0,
  "tg_seen": {
@@ -797,10 +797,6 @@
    "tg:xtxixty:7147"
   ],
   "banksta": [
-   "tg:banksta:108590",
-   "tg:banksta:108591",
-   "tg:banksta:108592",
-   "tg:banksta:108593",
    "tg:banksta:108594",
    "tg:banksta:108596",
    "tg:banksta:108597",
@@ -896,7 +892,11 @@
    "tg:banksta:108792",
    "tg:banksta:108793",
    "tg:banksta:108795",
-   "tg:banksta:108796"
+   "tg:banksta:108796",
+   "tg:banksta:108798",
+   "tg:banksta:108799",
+   "tg:banksta:108806",
+   "tg:banksta:108814"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85165",
@@ -1207,22 +1207,17 @@
  },
  "rate_samples": [
   {
-   "ts": 1798738434.33226,
+   "ts": 1798757405.2076108,
    "usd": null,
    "cny": null
   },
   {
-   "ts": 1798757405.2076108,
+   "ts": 1798773658.8363523,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "tg:rbc_news:161664",
-  "tg:banksta:106436",
-  "a00229b77358be20",
-  "db84cc93d7ba405a",
-  "e009a2fa6205d16d",
   "d1f2a7f213308527",
   "tg:banksta:106451",
   "bae91d3ac10bd7cd",
@@ -1717,7 +1712,12 @@
   "47a584ebb742cf08",
   "b4fd8a7db46c520f",
   "c9943845108b32ba",
-  "cac097bd703092ec"
+  "cac097bd703092ec",
+  "f0ceb306a04576d0",
+  "5416eb1bb9a0c70c",
+  "db2873537bd341ca",
+  "7d4d44dc4f3f256b",
+  "3d91374a2f36403b"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1755,6 +1755,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798757455.350488
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Лимит пополнения гражданами РФ счета цифрового рубля…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798773748.8609452
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Канадский доллар упал почти на 5% за 2026 год",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798773750.6721404
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Прожиточный минимум в России впервые превысил 20 тысяч…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798773752.460123
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Страховые пенсии по старости в 2027 году вырастут в…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798773754.256527
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Максимальный размер единого пособия превысит 19,6 тысячи…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798773756.1356807
   }
  ],
  "recent_news": [
