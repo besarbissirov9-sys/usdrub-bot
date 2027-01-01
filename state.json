@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2027-01-01",
  "posted": [
-  "tg:rbc_news:161701",
-  "9fdd7717e564ef8c",
-  "c63f33daf0fe5061",
-  "e26c077d63b63ccc",
-  "51ecfcc24849fa04",
   "b8d45ca7e3985b97",
   "35093f7eaed06422",
   "fc55bf0e1a22330f",
@@ -501,16 +496,16 @@
   "d5115b89586d5da9",
   "a0fba516c562f10d",
   "9dc4a117011a86b5",
-  "f845c88e2dcb8c92"
+  "f845c88e2dcb8c92",
+  "tg:rbc_news:163974",
+  "167f925b149b821c",
+  "875401cfebac1e50",
+  "tg:banksta:108835",
+  "b1af483210f179d1"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398649",
-   "tg:markettwits:398651",
-   "tg:markettwits:398653",
-   "tg:markettwits:398654",
-   "tg:markettwits:398656",
    "tg:markettwits:398657",
    "tg:markettwits:398699",
    "tg:markettwits:398700",
@@ -605,10 +600,14 @@
    "tg:markettwits:398869",
    "tg:markettwits:398870",
    "tg:markettwits:398871",
-   "tg:markettwits:398872"
+   "tg:markettwits:398872",
+   "tg:markettwits:398873",
+   "tg:markettwits:398874",
+   "tg:markettwits:398875",
+   "tg:markettwits:398876",
+   "tg:markettwits:398877"
   ],
   "russianmacro": [
-   "tg:russianmacro:23812",
    "tg:russianmacro:23817",
    "tg:russianmacro:23818",
    "tg:russianmacro:23819",
@@ -707,7 +706,8 @@
    "tg:russianmacro:23968",
    "tg:russianmacro:23954",
    "tg:russianmacro:23974",
-   "tg:russianmacro:23958"
+   "tg:russianmacro:23958",
+   "tg:russianmacro:23961"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -794,21 +794,10 @@
    "tg:xtxixty:7145",
    "tg:xtxixty:7146",
    "tg:xtxixty:7149",
-   "tg:xtxixty:7147"
+   "tg:xtxixty:7147",
+   "tg:xtxixty:7148"
   ],
   "banksta": [
-   "tg:banksta:108610",
-   "tg:banksta:108619",
-   "tg:banksta:108620",
-   "tg:banksta:108622",
-   "tg:banksta:108626",
-   "tg:banksta:108628",
-   "tg:banksta:108632",
-   "tg:banksta:108635",
-   "tg:banksta:108634",
-   "tg:banksta:108643",
-   "tg:banksta:108645",
-   "tg:banksta:108646",
    "tg:banksta:108648",
    "tg:banksta:108649",
    "tg:banksta:108650",
@@ -896,13 +885,21 @@
    "tg:banksta:108820",
    "tg:banksta:108821",
    "tg:banksta:108822",
-   "tg:banksta:108823"
+   "tg:banksta:108823",
+   "tg:banksta:108831",
+   "tg:banksta:108832",
+   "tg:banksta:108836",
+   "tg:banksta:108837",
+   "tg:banksta:108838",
+   "tg:banksta:108840",
+   "tg:banksta:108841",
+   "tg:banksta:108842",
+   "tg:banksta:108843",
+   "tg:banksta:108844",
+   "tg:banksta:108846",
+   "tg:banksta:108835"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:85166",
-   "tg:cbrstocks:85167",
-   "tg:cbrstocks:85168",
-   "tg:cbrstocks:85169",
    "tg:cbrstocks:85170",
    "tg:cbrstocks:85171",
    "tg:cbrstocks:85172",
@@ -998,23 +995,13 @@
    "tg:cbrstocks:85283",
    "tg:cbrstocks:85284",
    "tg:cbrstocks:85285",
-   "tg:cbrstocks:85269"
+   "tg:cbrstocks:85269",
+   "tg:cbrstocks:85277",
+   "tg:cbrstocks:85278",
+   "tg:cbrstocks:85279",
+   "tg:cbrstocks:85280"
   ],
   "rbc_news": [
-   "tg:rbc_news:163807",
-   "tg:rbc_news:163808",
-   "tg:rbc_news:163810",
-   "tg:rbc_news:163811",
-   "tg:rbc_news:163812",
-   "tg:rbc_news:163813",
-   "tg:rbc_news:163814",
-   "tg:rbc_news:163815",
-   "tg:rbc_news:163816",
-   "tg:rbc_news:163817",
-   "tg:rbc_news:163818",
-   "tg:rbc_news:163819",
-   "tg:rbc_news:163820",
-   "tg:rbc_news:163821",
    "tg:rbc_news:163822",
    "tg:rbc_news:163823",
    "tg:rbc_news:163824",
@@ -1100,18 +1087,23 @@
    "tg:rbc_news:163946",
    "tg:rbc_news:163947",
    "tg:rbc_news:163948",
-   "tg:rbc_news:163949"
+   "tg:rbc_news:163949",
+   "tg:rbc_news:163963",
+   "tg:rbc_news:163964",
+   "tg:rbc_news:163965",
+   "tg:rbc_news:163966",
+   "tg:rbc_news:163967",
+   "tg:rbc_news:163968",
+   "tg:rbc_news:163969",
+   "tg:rbc_news:163970",
+   "tg:rbc_news:163971",
+   "tg:rbc_news:163972",
+   "tg:rbc_news:163973",
+   "tg:rbc_news:163975",
+   "tg:rbc_news:163976",
+   "tg:rbc_news:163974"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83649",
-   "tg:interfaxonline:83650",
-   "tg:interfaxonline:83652",
-   "tg:interfaxonline:83653",
-   "tg:interfaxonline:83654",
-   "tg:interfaxonline:83655",
-   "tg:interfaxonline:83656",
-   "tg:interfaxonline:83657",
-   "tg:interfaxonline:83658",
    "tg:interfaxonline:83659",
    "tg:interfaxonline:83660",
    "tg:interfaxonline:83661",
@@ -1202,22 +1194,26 @@
    "tg:interfaxonline:83754",
    "tg:interfaxonline:83755",
    "tg:interfaxonline:83756",
-   "tg:interfaxonline:83757"
+   "tg:interfaxonline:83757",
+   "tg:interfaxonline:83758",
+   "tg:interfaxonline:83759",
+   "tg:interfaxonline:83760",
+   "tg:interfaxonline:83761",
+   "tg:interfaxonline:83762",
+   "tg:interfaxonline:83763",
+   "tg:interfaxonline:83764",
+   "tg:interfaxonline:83765",
+   "tg:interfaxonline:83766"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798802787.501736,
+   "ts": 1798829857.297791,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "40ac09c4408f052d",
-  "tg:interfaxonline:82295",
-  "tg:cbrstocks:84586",
-  "90874dddcb7d4a68",
-  "tg:rbc_news:161701",
   "9fdd7717e564ef8c",
   "c63f33daf0fe5061",
   "e26c077d63b63ccc",
@@ -1712,7 +1708,12 @@
   "d5115b89586d5da9",
   "a0fba516c562f10d",
   "9dc4a117011a86b5",
-  "f845c88e2dcb8c92"
+  "f845c88e2dcb8c92",
+  "tg:rbc_news:163974",
+  "167f925b149b821c",
+  "875401cfebac1e50",
+  "tg:banksta:108835",
+  "b1af483210f179d1"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1820,6 +1821,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798802816.4220319
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Среди российских миллиардеров больше всего Скорпионов, а…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798829880.8609872
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "В новогоднем тираже \"Русского лото\" разыграли рекордные…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798829883.1470935
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "С Наступающим Новым годом, Друзья!!! Желаем Вам увидеть…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798829885.2265646
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "С 1 января 2027 года в России начали действовать более 100…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798829887.2958777
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Записки мыслей на 2027 год",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798829889.373767
   }
  ],
  "recent_news": [
@@ -2028,7 +2064,7 @@
  "week_cal": "2026-12-28",
  "week_poll": "2026-12-28",
  "week_chart": "2026-12-27",
- "digest_date": "2026-12-31",
- "week_fc": "2026-12-25",
+ "digest_date": "2027-01-01",
+ "week_fc": "2027-01-01",
  "rate_remind": "2026-12-18"
 }
