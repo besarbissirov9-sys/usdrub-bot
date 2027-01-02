@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2027-01-01",
  "posted": [
-  "b8d45ca7e3985b97",
-  "35093f7eaed06422",
-  "fc55bf0e1a22330f",
-  "837623bf25377f19",
-  "c7660890e559f7d9",
   "349e913e2a4468e5",
   "tg:interfaxonline:82370",
   "79ca12d91dbfd1c3",
@@ -501,12 +496,16 @@
   "167f925b149b821c",
   "875401cfebac1e50",
   "tg:banksta:108835",
-  "b1af483210f179d1"
+  "b1af483210f179d1",
+  "tg:banksta:108851",
+  "6ff82f8c8a4a7f77",
+  "f507846bbe3252ce",
+  "6d9550ace239c27a",
+  "b51a4a657cfe2cc4"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398657",
    "tg:markettwits:398699",
    "tg:markettwits:398700",
    "tg:markettwits:398701",
@@ -605,7 +604,8 @@
    "tg:markettwits:398874",
    "tg:markettwits:398875",
    "tg:markettwits:398876",
-   "tg:markettwits:398877"
+   "tg:markettwits:398877",
+   "tg:markettwits:398878"
   ],
   "russianmacro": [
    "tg:russianmacro:23817",
@@ -798,14 +798,6 @@
    "tg:xtxixty:7148"
   ],
   "banksta": [
-   "tg:banksta:108648",
-   "tg:banksta:108649",
-   "tg:banksta:108650",
-   "tg:banksta:108651",
-   "tg:banksta:108652",
-   "tg:banksta:108655",
-   "tg:banksta:108656",
-   "tg:banksta:108658",
    "tg:banksta:108659",
    "tg:banksta:108660",
    "tg:banksta:108661",
@@ -897,7 +889,15 @@
    "tg:banksta:108843",
    "tg:banksta:108844",
    "tg:banksta:108846",
-   "tg:banksta:108835"
+   "tg:banksta:108835",
+   "tg:banksta:108847",
+   "tg:banksta:108848",
+   "tg:banksta:108849",
+   "tg:banksta:108850",
+   "tg:banksta:108852",
+   "tg:banksta:108853",
+   "tg:banksta:108854",
+   "tg:banksta:108851"
   ],
   "cbrstocks": [
    "tg:cbrstocks:85170",
@@ -1002,9 +1002,6 @@
    "tg:cbrstocks:85280"
   ],
   "rbc_news": [
-   "tg:rbc_news:163822",
-   "tg:rbc_news:163823",
-   "tg:rbc_news:163824",
    "tg:rbc_news:163825",
    "tg:rbc_news:163826",
    "tg:rbc_news:163827",
@@ -1101,7 +1098,10 @@
    "tg:rbc_news:163973",
    "tg:rbc_news:163975",
    "tg:rbc_news:163976",
-   "tg:rbc_news:163974"
+   "tg:rbc_news:163974",
+   "tg:rbc_news:163983",
+   "tg:rbc_news:163984",
+   "tg:rbc_news:163993"
   ],
   "interfaxonline": [
    "tg:interfaxonline:83659",
@@ -1211,14 +1211,14 @@
    "ts": 1798829857.297791,
    "usd": null,
    "cny": null
+  },
+  {
+   "ts": 1798849709.215212,
+   "usd": null,
+   "cny": null
   }
  ],
  "ai_seen": [
-  "9fdd7717e564ef8c",
-  "c63f33daf0fe5061",
-  "e26c077d63b63ccc",
-  "51ecfcc24849fa04",
-  "b8d45ca7e3985b97",
   "35093f7eaed06422",
   "fc55bf0e1a22330f",
   "837623bf25377f19",
@@ -1713,149 +1713,49 @@
   "167f925b149b821c",
   "875401cfebac1e50",
   "tg:banksta:108835",
-  "b1af483210f179d1"
+  "b1af483210f179d1",
+  "tg:banksta:108851",
+  "6ff82f8c8a4a7f77",
+  "f507846bbe3252ce",
+  "6d9550ace239c27a",
+  "b51a4a657cfe2cc4"
  ],
  "layout_i": 0,
  "day_news": [
   {
-   "date": "2027-01-01",
-   "headline": "Минимальная зарплата в Подмосковье увеличилась до 30 тысяч…",
+   "date": "2027-01-02",
+   "headline": "С нового года оперативная память в Китае начала резко…",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798757446.9079967
+   "ts": 1798849725.3474543
   },
   {
-   "date": "2027-01-01",
-   "headline": "Минимальный размер пенсии с городской доплатой в Москве…",
+   "date": "2027-01-02",
+   "headline": "Мои итоги года и декабря",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798757448.9861128
+   "ts": 1798849727.240275
   },
   {
-   "date": "2027-01-01",
-   "headline": "Прожиточный минимум в Москве вырос до 26 432 рублей",
+   "date": "2027-01-02",
+   "headline": "Начало эпохи электрокаров?",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798757451.0857887
+   "ts": 1798849729.1128528
   },
   {
-   "date": "2027-01-01",
-   "headline": "Выплаты по больничным для самозанятых увеличатся до 37…",
+   "date": "2027-01-02",
+   "headline": "Наши деньги и долги. Итоги Ноября.",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798757453.3132079
+   "ts": 1798849731.0101764
   },
   {
-   "date": "2027-01-01",
-   "headline": "Минимальный размер оплаты труда в России превысил 28 тысяч…",
+   "date": "2027-01-02",
+   "headline": "Пузырь недвижимости в России начал лопаться",
    "impact": "neutral",
    "urgent": false,
-   "ts": 1798757455.350488
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Лимит пополнения гражданами РФ счета цифрового рубля…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798773748.8609452
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Канадский доллар упал почти на 5% за 2026 год",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798773750.6721404
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Прожиточный минимум в России впервые превысил 20 тысяч…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798773752.460123
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Страховые пенсии по старости в 2027 году вырастут в…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798773754.256527
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Максимальный размер единого пособия превысит 19,6 тысячи…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798773756.1356807
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "С 1 февраля маткапитал при рождении двойни превысит 1 млн…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798802808.6747723
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Читатель предложил судить ИИ двумя мерами — точностью и…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798802810.5880475
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "💼 Итоги 66 месяцев инвестиций — сильнее отдалился от 10…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798802812.61659
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Размер маткапитала впервые превысит миллион рублей",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798802814.5219827
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Максимальная сумма пособия по больничным вырастет до 239…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798802816.4220319
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Среди российских миллиардеров больше всего Скорпионов, а…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798829880.8609872
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "В новогоднем тираже \"Русского лото\" разыграли рекордные…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798829883.1470935
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "С Наступающим Новым годом, Друзья!!! Желаем Вам увидеть…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798829885.2265646
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "С 1 января 2027 года в России начали действовать более 100…",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798829887.2958777
-  },
-  {
-   "date": "2027-01-01",
-   "headline": "Записки мыслей на 2027 год",
-   "impact": "neutral",
-   "urgent": false,
-   "ts": 1798829889.373767
+   "ts": 1798849732.9882276
   }
  ],
  "recent_news": [
