@@ -2,11 +2,6 @@
  "last_rate": 80.81,
  "summary_date": "2027-01-02",
  "posted": [
-  "e1ee341712cd10cd",
-  "758111def549d5ee",
-  "tg:cbrstocks:84693",
-  "64a1f60b506d7b55",
-  "c01e888c61be5e89",
   "aba32dcb8addb951",
   "4bbd731538b8258c",
   "tg:banksta:106781",
@@ -501,12 +496,16 @@
   "17a585609ea2bb0c",
   "3c509f6616c78cba",
   "f320bdc4a6254ff7",
-  "a699d6aaf345e81d"
+  "a699d6aaf345e81d",
+  "tg:rbc_news:164015",
+  "tg:rbc_news:164005",
+  "50489a654dceca92",
+  "8777b88289b767a1",
+  "9e2ecf0002d0ff57"
  ],
  "key_rate": 14.0,
  "tg_seen": {
   "markettwits": [
-   "tg:markettwits:398700",
    "tg:markettwits:398701",
    "tg:markettwits:398702",
    "tg:markettwits:398703",
@@ -605,11 +604,10 @@
    "tg:markettwits:398876",
    "tg:markettwits:398877",
    "tg:markettwits:398878",
-   "tg:markettwits:398879"
+   "tg:markettwits:398879",
+   "tg:markettwits:398880"
   ],
   "russianmacro": [
-   "tg:russianmacro:23817",
-   "tg:russianmacro:23818",
    "tg:russianmacro:23819",
    "tg:russianmacro:23808",
    "tg:russianmacro:23825",
@@ -707,7 +705,9 @@
    "tg:russianmacro:23954",
    "tg:russianmacro:23974",
    "tg:russianmacro:23958",
-   "tg:russianmacro:23961"
+   "tg:russianmacro:23961",
+   "tg:russianmacro:23969",
+   "tg:russianmacro:23975"
   ],
   "xtxixty": [
    "tg:xtxixty:6953",
@@ -798,19 +798,6 @@
    "tg:xtxixty:7148"
   ],
   "banksta": [
-   "tg:banksta:108663",
-   "tg:banksta:108664",
-   "tg:banksta:108667",
-   "tg:banksta:108668",
-   "tg:banksta:108669",
-   "tg:banksta:108671",
-   "tg:banksta:108672",
-   "tg:banksta:108670",
-   "tg:banksta:108653",
-   "tg:banksta:108673",
-   "tg:banksta:108675",
-   "tg:banksta:108677",
-   "tg:banksta:108679",
    "tg:banksta:108680",
    "tg:banksta:108681",
    "tg:banksta:108682",
@@ -897,11 +884,22 @@
    "tg:banksta:108857",
    "tg:banksta:108859",
    "tg:banksta:108861",
-   "tg:banksta:108862"
+   "tg:banksta:108862",
+   "tg:banksta:108864",
+   "tg:banksta:108865",
+   "tg:banksta:108866",
+   "tg:banksta:108867",
+   "tg:banksta:108868",
+   "tg:banksta:108869",
+   "tg:banksta:108870",
+   "tg:banksta:108871",
+   "tg:banksta:108878",
+   "tg:banksta:108879",
+   "tg:banksta:108880",
+   "tg:banksta:108881",
+   "tg:banksta:108882"
   ],
   "cbrstocks": [
-   "tg:cbrstocks:85171",
-   "tg:cbrstocks:85172",
    "tg:cbrstocks:85173",
    "tg:cbrstocks:85174",
    "tg:cbrstocks:85177",
@@ -999,29 +997,11 @@
    "tg:cbrstocks:85278",
    "tg:cbrstocks:85279",
    "tg:cbrstocks:85280",
-   "tg:cbrstocks:85286"
+   "tg:cbrstocks:85286",
+   "tg:cbrstocks:85287",
+   "tg:cbrstocks:85289"
   ],
   "rbc_news": [
-   "tg:rbc_news:163851",
-   "tg:rbc_news:163856",
-   "tg:rbc_news:163857",
-   "tg:rbc_news:163859",
-   "tg:rbc_news:163860",
-   "tg:rbc_news:163861",
-   "tg:rbc_news:163862",
-   "tg:rbc_news:163863",
-   "tg:rbc_news:163865",
-   "tg:rbc_news:163866",
-   "tg:rbc_news:163867",
-   "tg:rbc_news:163868",
-   "tg:rbc_news:163869",
-   "tg:rbc_news:163870",
-   "tg:rbc_news:163871",
-   "tg:rbc_news:163872",
-   "tg:rbc_news:163873",
-   "tg:rbc_news:163874",
-   "tg:rbc_news:163877",
-   "tg:rbc_news:163882",
    "tg:rbc_news:163887",
    "tg:rbc_news:163888",
    "tg:rbc_news:163889",
@@ -1101,29 +1081,29 @@
    "tg:rbc_news:163994",
    "tg:rbc_news:163995",
    "tg:rbc_news:163996",
-   "tg:rbc_news:163997"
+   "tg:rbc_news:163997",
+   "tg:rbc_news:164001",
+   "tg:rbc_news:164002",
+   "tg:rbc_news:164003",
+   "tg:rbc_news:164004",
+   "tg:rbc_news:164006",
+   "tg:rbc_news:164007",
+   "tg:rbc_news:164008",
+   "tg:rbc_news:164009",
+   "tg:rbc_news:164010",
+   "tg:rbc_news:164011",
+   "tg:rbc_news:164012",
+   "tg:rbc_news:164013",
+   "tg:rbc_news:164014",
+   "tg:rbc_news:164016",
+   "tg:rbc_news:164017",
+   "tg:rbc_news:164018",
+   "tg:rbc_news:164019",
+   "tg:rbc_news:164020",
+   "tg:rbc_news:164015",
+   "tg:rbc_news:164005"
   ],
   "interfaxonline": [
-   "tg:interfaxonline:83666",
-   "tg:interfaxonline:83667",
-   "tg:interfaxonline:83668",
-   "tg:interfaxonline:83669",
-   "tg:interfaxonline:83670",
-   "tg:interfaxonline:83671",
-   "tg:interfaxonline:83672",
-   "tg:interfaxonline:83674",
-   "tg:interfaxonline:83675",
-   "tg:interfaxonline:83676",
-   "tg:interfaxonline:83677",
-   "tg:interfaxonline:83678",
-   "tg:interfaxonline:83679",
-   "tg:interfaxonline:83680",
-   "tg:interfaxonline:83681",
-   "tg:interfaxonline:83682",
-   "tg:interfaxonline:83683",
-   "tg:interfaxonline:83684",
-   "tg:interfaxonline:83685",
-   "tg:interfaxonline:83686",
    "tg:interfaxonline:83688",
    "tg:interfaxonline:83689",
    "tg:interfaxonline:83691",
@@ -1203,22 +1183,37 @@
    "tg:interfaxonline:83768",
    "tg:interfaxonline:83769",
    "tg:interfaxonline:83770",
-   "tg:interfaxonline:83771"
+   "tg:interfaxonline:83771",
+   "tg:interfaxonline:83791",
+   "tg:interfaxonline:83792",
+   "tg:interfaxonline:83793",
+   "tg:interfaxonline:83794",
+   "tg:interfaxonline:83795",
+   "tg:interfaxonline:83796",
+   "tg:interfaxonline:83797",
+   "tg:interfaxonline:83798",
+   "tg:interfaxonline:83799",
+   "tg:interfaxonline:83800",
+   "tg:interfaxonline:83801",
+   "tg:interfaxonline:83802",
+   "tg:interfaxonline:83803",
+   "tg:interfaxonline:83804",
+   "tg:interfaxonline:83805",
+   "tg:interfaxonline:83806",
+   "tg:interfaxonline:83807",
+   "tg:interfaxonline:83808",
+   "tg:interfaxonline:83809",
+   "tg:interfaxonline:83810"
   ]
  },
  "rate_samples": [
   {
-   "ts": 1798872981.0877366,
+   "ts": 1798899137.9761286,
    "usd": null,
    "cny": null
   }
  ],
  "ai_seen": [
-  "79ca12d91dbfd1c3",
-  "8a08ac19697922d6",
-  "92beefa518b1c24e",
-  "e1ee341712cd10cd",
-  "758111def549d5ee",
   "tg:cbrstocks:84693",
   "64a1f60b506d7b55",
   "c01e888c61be5e89",
@@ -1713,7 +1708,12 @@
   "17a585609ea2bb0c",
   "3c509f6616c78cba",
   "f320bdc4a6254ff7",
-  "a699d6aaf345e81d"
+  "a699d6aaf345e81d",
+  "tg:rbc_news:164015",
+  "tg:rbc_news:164005",
+  "50489a654dceca92",
+  "8777b88289b767a1",
+  "9e2ecf0002d0ff57"
  ],
  "layout_i": 0,
  "day_news": [
@@ -1786,6 +1786,41 @@
    "impact": "neutral",
    "urgent": false,
    "ts": 1798873009.3298213
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "🎄Вклады в январе: стоит ли ждать более выгодных ставок…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798899208.3663695
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "🎙 В ближайший час на Радио РБК вся последняя информация об…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798899210.3102477
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Эксперт назвал наиболее привлекательную валюту для…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798899212.1259842
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "ФНС и ЦБ расширяют обмен данными по счетам физлиц, не…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798899213.9268785
+  },
+  {
+   "date": "2027-01-02",
+   "headline": "Путин разрешил направлять сотрудников ЦБ в дипмиссии за…",
+   "impact": "neutral",
+   "urgent": false,
+   "ts": 1798899215.7221181
   }
  ],
  "recent_news": [
